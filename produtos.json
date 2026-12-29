@@ -118,13 +118,13 @@
         "tombado"
       ],
       "ordem": 2,
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "ativo": true,
       "destaque": false,
       "novidade": true,
       "personalizavel": false,
       "fotos": [
-        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395582410-cropped-1784395586052.webp",
+        "/images/fundo-branco/vaso-tombado-cinza-claro-branco.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395382228-cropped-1784395385929.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395373501-cropped-1784395377042.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395405196-cropped-1784395408896.webp"
@@ -396,13 +396,13 @@
         "texturizado"
       ],
       "ordem": 7,
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "ativo": true,
       "destaque": false,
       "novidade": true,
       "personalizavel": false,
       "fotos": [
-        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394954363-cropped-1784394956383.webp",
+        "/images/fundo-branco/vaso-texturizado-azul-branco.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388189382-cropped-1784388191241.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388207131-cropped-1784388209070.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388216803-cropped-1784388218903.webp",
@@ -511,13 +511,13 @@
         "com prato"
       ],
       "ordem": 9,
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "ativo": true,
       "destaque": false,
       "novidade": true,
       "personalizavel": false,
       "fotos": [
-        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394916307-cropped-1784394918808.webp",
+        "/images/fundo-branco/vaso-texturizado-com-prato-azul-branco.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390222505-cropped-1784390224958.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390229672-cropped-1784390232396.webp"
       ],
@@ -1446,13 +1446,13 @@
         "esmaltado"
       ],
       "ordem": 30,
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "ativo": true,
       "destaque": false,
       "novidade": false,
       "personalizavel": false,
       "fotos": [
-        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872494086-vaso-de-cermica-esmaltado-orquidea-p.webp",
+        "/images/fundo-branco/vaso-orquidea-branco-com-preto-branco.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124838576-cropped-1784124837910.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124843430-cropped-1784124842959.webp",
         "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124829010-cropped-1784124828579.webp"
@@ -1886,15 +1886,14 @@
       "descricao": "Combina com ambientes modernos, rústicos e minimalistas. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade.",
       "etiquetas": [],
       "ordem": 37,
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "ativo": true,
       "destaque": false,
       "novidade": false,
       "personalizavel": false,
       "fotos": [
-        "/images/img_edit/img7/reto_barril_escovado2.webp",
-        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395050496-cropped-1784395054378.webp",
-        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784120306437-cropped-1784120305686.webp"
+        "/images/fundo-branco/barril-escovado-verniz.webp",
+        "/images/fundo-branco/barril-escovado-verniz-detalhe.webp"
       ],
       "cores": [
         {
@@ -1906,7 +1905,7 @@
         {
           "nome": "Verniz",
           "fotos": [
-            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780311922627-instagram1.webp"
+            "/images/fundo-branco/barril-escovado-verniz.webp"
           ]
         }
       ],
