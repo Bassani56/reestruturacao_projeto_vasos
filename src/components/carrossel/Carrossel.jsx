@@ -63,7 +63,7 @@ export default function Carrossel() {
           return (
             <article
               key={slide.id}
-              className={`slide ${ativo ? 'slide--ativo' : ''}`}
+              className={`slide slide--${slide.formato} ${ativo ? 'slide--ativo' : ''}`}
               aria-roledescription="slide"
               aria-label={`${indice + 1} de ${slides.length}`}
               aria-hidden={!ativo}
