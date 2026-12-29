@@ -1,0 +1,1229 @@
+{
+  "img1": {
+    "id": 1,
+    "titulo": "Vasos Parede Babado com Prato",
+    "categoria": ["babado"],
+    "variacoes": [
+        {
+            "acabamento": "Natural",
+            "modelo": "Único",
+            "preco": 25.00
+        },
+        {
+            "acabamento": "Pintado",
+            "modelo": "Único",
+            "preco": 30.00
+        }
+    ],
+    "cor": [],
+    "desenho": ["liso"],
+    "imagens": [
+        "/images/img_edit/img1"
+    ],
+    "medidas": [
+        {
+            "modelo": "Único",
+            "dimensoes": "15cm x 20cm"
+        }
+    ],
+    "ativo": true,
+    "descricao": "O Vaso de Parede Babado com Prato une praticidade e charme em um design artesanal com acabamento liso. Ideal para decorar paredes internas ou externas, ele valoriza plantas pendentes e pequenas flores, mantendo o ambiente organizado graças ao prato integrado.\n\nMaterial: Cerâmica artesanal\nMedidas: 15 cm x 20 cm\nAcabamentos disponíveis: Natural ou Pintado\nModelo: Único\n\nCada peça é produzida manualmente e pode apresentar pequenas variações, tornando cada vaso único e especial."
+  },
+
+  "img2": {
+    "id": 2,
+    "titulo": "Bacias Alta Envelhecida Alto Brilho",
+    "categoria": ["bacia"],
+    "variacoes": [
+        {
+        "acabamento": "Natural",
+        "modelo": "Único",
+        "preco": 25.00
+        },
+        {
+        "acabamento": "Pintado",
+        "modelo": "Único",
+        "preco": 30.00
+        }
+    ],
+    "cor": [],
+    "desenho": ["envelhecido"],
+    "imagens": [
+        "/images/img_edit/img2"
+    ],
+    "medidas": [
+        {
+            "modelo": "Único",
+            "dimensoes": "13cm x 23cm"
+        }
+    ],
+    "ativo": true,
+    "descricao": "A Bacia Alta Envelhecida Alto Brilho combina rusticidade e elegância em um acabamento envelhecido com brilho especial. Ideal para composições decorativas, arranjos ou uso como cachepô, trazendo personalidade para qualquer ambiente.\n\nMaterial: Cerâmica artesanal\nMedidas: 13 cm x 23 cm\nAcabamentos disponíveis: Natural ou Pintado\nModelo: Único\n\nPor ser uma peça artesanal, pequenas variações de cor e textura podem ocorrer, tornando cada item único."
+
+  },
+
+  "img3": {
+    "id": 3,
+  "titulo": "Vasos Charuto Alto",
+  "categoria": ["alto"],
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 200.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 150.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 300.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 250.00
+    }
+  ],
+  "cor": [],
+  "desenho": ["liso"],
+  "imagens": [
+    "/images/img_edit/img3"
+  ],
+  "medidas": [
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "50cm x 15cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "60cm x 30cm"
+    }
+  ],
+  "ativo": true,
+  "descricao": "O Vaso Charuto Alto apresenta um design moderno e elegante, perfeito para destacar plantas de porte médio e grande. Seu formato alongado e acabamento liso valorizam ambientes internos ou externos, trazendo um toque sofisticado à decoração.\n\nMaterial: Cerâmica artesanal\nModelos disponíveis: Modelo 1 (60 cm x 30 cm) e Modelo 2 (50 cm x 15 cm)\nAcabamentos: Natural ou Pintado\n\nPeça produzida manualmente, podendo apresentar pequenas variações que tornam cada vaso exclusivo."
+
+  },
+  "img4": {
+    "id": 4,
+    "titulo": "Vasos Cilindro Alto",
+    "categoria": ["alto"],
+    "variacoes": [
+        {
+        "acabamento": "Natural",
+        "modelo": "Único",
+        "preco": 250.00
+        },
+        {
+        "acabamento": "Pintado",
+        "modelo": "Único",
+        "preco": 300.00
+        }
+    ],
+    "cor": [],
+    "desenho": ["liso"],
+    "imagens": [
+        "/images/img_edit/img4"
+    ],
+    "medidas": [
+        {
+        "modelo": "Único",
+        "dimensoes": "70cm x 23cm"
+        }
+    ],
+    "ativo": true,
+    "descricao": "O Vaso Cilindro Alto combina elegância e minimalismo em um formato alongado que valoriza plantas de grande porte. Seu acabamento liso e design moderno tornam a peça ideal para compor ambientes sofisticados, tanto internos quanto externos.\n\nMaterial: Cerâmica artesanal\nMedidas: 70 cm x 23 cm\nAcabamentos: Natural ou Pintado\nModelo: Único\n\nPeça feita manualmente, podendo apresentar pequenas variações que tornam cada vaso exclusivo."
+
+  },
+
+  "img5": {
+    "id": 5,
+    "titulo": "Vasos Parede Babado com Prato Baixo",
+    "categoria": ["babado"],
+    "variacoes": [
+        {
+            "acabamento": "Natural",
+            "modelo": "Modelo 1",
+            "preco": 18.00
+        },
+        {
+            "acabamento": "Natural",
+            "modelo": "Modelo 2",
+            "preco": 20.00
+        },
+        {
+            "acabamento": "Pintado",
+            "modelo": "Modelo 1",
+            "preco": 25.00
+        },
+        {
+            "acabamento": "Pintado",
+            "modelo": "Modelo 2",
+            "preco": 28.00
+        }
+    ],
+    "cor": [],
+    "desenho": ["liso"],
+    "imagens": [
+        "/images/img_edit/img5"
+    ],
+    "medidas": [
+        {
+            "modelo": "Modelo 1",
+            "dimensoes": "15cm x 20cm"
+        },
+        {
+            "modelo": "Modelo 2",
+            "dimensoes": "18cm x 22cm"
+        }
+    ],
+    "ativo": true,
+    "descricao": "O Vaso de Parede Babado com Prato é perfeito para trazer charme às paredes internas ou externas. Seu design com babados e acabamento liso destaca plantas pendentes e pequenas flores, enquanto o prato integrado mantém tudo organizado.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 15cm x 20cm | Modelo 2 – 18cm x 22cm\nAcabamentos: Natural ou Pintado\n\nPor ser uma peça artesanal, cada vaso pode apresentar pequenas variações que tornam o produto único."
+
+  },
+
+  "img6": {
+    "id": 6,
+    "titulo": "Fonte",
+    "categoria": ["fonte"],
+    "variacoes": [
+       
+        {
+        "acabamento": "",
+        "modelo": "Sem Bomba",
+        "preco": 350.00
+        },
+         {
+        "acabamento": "",
+        "modelo": "Com Bomba",
+        "preco": 450.00
+        }
+    ],
+    "cor": [],
+    "desenho": ["liso"],
+    "imagens": ["/images/img_edit/img6"],
+    "medidas": [
+        {
+        "modelo": "Único",
+        "dimensoes": "110cm x 46cm"
+        }
+    ],
+    "ativo": true,
+    "descricao": "A Fonte Decorativa traz elegância e tranquilidade para jardins, varandas ou ambientes internos. Com design liso e acabamento pintado, ela se destaca como peça central na decoração.\n\nMaterial: Cerâmica artesanal\nMedidas: 110cm x 46cm (Modelo Padrão)\nOpções: Com bomba ou Sem bomba\n\nProduto artesanal — pode apresentar pequenas variações que tornam cada peça única."
+
+  },
+
+  "img7": {
+    "id": 7,
+    "titulo": "Vasos Reto Barril Escovado",
+  "categoria": ["vaso"],
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Único",
+      "preco": 30.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Único",
+      "preco": 45.00
+    }
+  ],
+  "desenho": ["escovado"],
+  "imagens": ["/images/img_edit/img7"],
+  "medidas": [
+    {
+      "modelo": "Único",
+      "dimensoes": "28cm x 28cm"
+    }
+  ],
+  "ativo": true,
+  "descricao": "O Vaso Reto Barril Escovado combina um visual moderno com textura escovada que destaca sua presença em qualquer ambiente. Versátil e elegante, é ideal para plantas médias e para compor espaços internos ou externos.\n\nMaterial: Cerâmica artesanal\nMedidas: 28cm x 28cm (Padrão)\nAcabamentos: Natural ou Pintado\n\nPor ser artesanal, cada peça pode apresentar leves variações, tornando cada vaso único."
+  },
+
+  "img8": {
+    "id": 8,
+    "titulo": "Vaso Tombado Babado",
+  "categoria": ["babado"],
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Único",
+      "preco": 45.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Único",
+      "preco": 60.00
+    }
+  ],
+  "desenho": ["babado"],
+  "cor": [],
+  "imagens": ["/images/img_edit/img8"],
+  "medidas": [
+    {
+      "modelo": "Único",
+      "dimensoes": "34cm x 37cm"
+    }
+  ],
+  "ativo": true,
+  "descricao": "O Vaso Tombado Babado traz um design diferenciado com bordas em babado e formato inclinado que valoriza arranjos naturais. Ideal para composições decorativas em jardins e ambientes internos.\n\nMaterial: Cerâmica artesanal\nMedidas: 34cm x 37cm (Padrão)\nAcabamentos: Natural ou Pintado\n\nPor ser uma peça artesanal, podem ocorrer pequenas variações que tornam cada vaso único."
+
+  },
+
+  "img9": {
+    "id": 9,
+    "titulo": "Bacias Onduladas",
+  "categoria": ["bacia"],
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 50.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 38.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 3",
+      "preco": 22.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 65.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 45.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 3",
+      "preco": 30.00
+    }
+  ],
+  "desenho": ["ondulado"],
+  "cor": [],
+  "imagens": ["/images/img_edit/img9"],
+  "medidas": [
+    {
+      "modelo": "Modelo 3",
+      "dimensoes": "10cm x 16cm"
+    },
+
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "15cm x 35cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "20cm x 46cm"
+    }
+    
+  ],
+  "ativo": true,
+  "descricao": "As Bacias Onduladas combinam leveza e elegância com seu acabamento em ondas, trazendo movimento e charme para qualquer composição. Versáteis, são ideais para plantas, arranjos decorativos ou uso como centro de mesa.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: 20cm x 46cm | 15cm x 35cm | 10cm x 16cm\nAcabamentos: Natural ou Pintado\n\nPor serem peças artesanais, pequenas variações podem ocorrer, tornando cada bacia única."
+
+
+  },
+  
+  "img10": {
+    "id": 10,
+    "titulo": "Comedor Pet",
+  "categoria": ["comedouro"],
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 20.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 14.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 25.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 18.00
+    }
+  ],
+  "desenho": ["liso"],
+  "cor": [],
+  "imagens": ["/images/img_edit/img10"],
+  "medidas": [
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "8cm x 13cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "8cm x 17cm"
+    }
+  ],
+  "ativo": true,
+  "descricao": "O Comedor Pet é a união perfeita entre funcionalidade e charme artesanal. Produzido em cerâmica resistente, oferece estabilidade e um visual elegante para o cantinho do seu pet.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: 8cm x 17cm | 8cm x 13cm\nAcabamentos: Natural ou Pintado\n\nCada peça é feita manualmente, podendo apresentar pequenas variações que tornam o produto único."
+  },
+
+  "img11": {
+    "id": 10,
+    "titulo": "Vaso de Granito Cuia com Terrário",
+  "categoria": ["granito", "cuia", "terrario"],
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Único",
+      "preco": 25.00
+    },
+  
+    {
+      "acabamento": "Pintado",
+      "modelo": "Único",
+      "preco": 35.00
+    }
+   
+  ],
+  "desenho": ["liso"],
+  "cor": [],
+  "imagens": ["/images/img_edit/img11"],
+  "medidas": [
+    {
+      "modelo": "Único",
+      "dimensoes": "24cm x 16cm"
+    }
+  ],
+  "ativo": true,
+  "descricao": "O Vaso de Granito Cuia com Terrário traz um visual rústico e sofisticado, unindo a resistência do granito ao charme do formato em cuia. Ideal para compor terrários, suculentas e pequenos arranjos, valoriza jardins, varandas e ambientes internos com um toque natural e elegante.\n\nMaterial: Granito\nModelo e Medidas: Modelo Único – 24cm x 16cm\nAcabamentos: Natural ou Pintado\n\nPor se tratar de uma peça artesanal, pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+  },
+
+  "img12": {
+    "id": 10,
+    "titulo": "Vaso de Granito Cuia Terrário Duplo",
+  "categoria": ["granito", "cuia", "terrario"],
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 20.00
+    },
+
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 25.00
+    },
+  
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 30.00
+    },
+
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 35.00
+    }
+   
+  ],
+  "desenho": ["liso"],
+  "cor": [],
+  "imagens": ["/images/img_edit/img12"],
+  "medidas": [
+     {
+      "modelo": "Modelo 2",
+      "dimensoes": "7cm x 28cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "8cm x 14cm"
+    }
+  ],
+  "ativo": true,
+  "descricao": "O Vaso de Granito Cuia Terrário Duplo combina funcionalidade e charme rústico em uma peça versátil e elegante. Produzido em granito resistente, possui design em formato de cuia dupla, ideal para compor terrários, suculentas e pequenos arranjos, trazendo destaque e sofisticação para jardins, varandas e ambientes internos.\n\nMaterial: Granito\nModelos e Medidas: Modelo 1 – 8cm x 14cm | Modelo 2 – 7cm x 28cm\nAcabamentos: Natural ou Pintado\n\nPor se tratar de uma peça artesanal, pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único e exclusivo."
+  },
+
+  
+  "img13": {
+    "id": 13,
+    "titulo": "Vasos Cuia Granito Preto",
+  "categoria": ["granito"],
+  "slug": "vaso-cuia-granito-preto",
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 65.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 50.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 3",
+      "preco": 30.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 80.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 65.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 3",
+      "preco": 45.00
+    }
+  ],
+  "cor": ["granito preto"],
+  "desenho": ["granito"],
+  "imagens": [
+    "/images/img_edit/img13"
+  ],
+  "medidas": [
+     {
+      "modelo": "Modelo 3",
+      "dimensoes": "25cm x 28cm"
+    },
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "29cm x 29cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "34cm x 34cm"
+    }
+   
+  ],
+  "ativo": true,
+  "criadoEm": "2026-02-07",
+  "descricao": "O Vaso Cuia Granito Preto é uma peça robusta e elegante, com acabamento que imita pedra para um visual sofisticado. Disponível em três modelos e nos acabamentos Natural ou Pintado, combina com ambientes internos e externos."
+
+  },
+
+  "img14": {
+    "id": 14,
+    "titulo": "Vasos Colonial Tina Granito Preto",
+  "categoria": ["granito"],
+  "slug": "vaso-colonial-tina-granito-preto",
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 50.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 30.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 65.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 45.00
+    }
+  ],
+  "cor": ["granito preto"],
+  "desenho": ["colonial"],
+  "imagens": [
+    "/images/img_edit/img14"
+  ],
+  "medidas": [
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "20cm x 30cm"
+    },
+     {
+      "modelo": "Modelo 1",
+      "dimensoes": "25cm x 35cm"
+    }
+  ],
+  "ativo": true,
+  "criadoEm": "2026-02-07",
+  "descricao": "Os Vasos Colonial Tina Granito Preto unem elegância e tradição em uma peça artesanal que valoriza qualquer ambiente. Inspirados no estilo colonial, possuem acabamento sofisticado e textura que remete ao granito, trazendo charme e personalidade para jardins, varandas e áreas internas.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 25cm x 35cm | Modelo 2 – 20cm x 30cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+
+  },
+
+  "img15": {
+    "id": 15,
+    "titulo": "Bacias Granito Preto",
+  "categoria": ["bacia", "granito"],
+  "slug": "bacias-granito-preto",
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 55.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 35.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 70.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 50.00
+    }
+  ],
+  "cor": ["granito preto"],
+  "desenho": ["granito"],
+  "imagens": [
+    "/images/img_edit/img15"
+  ],
+  "medidas": [
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "12cm x 34cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "9cm x 43cm"
+    }
+  ],
+  "ativo": true,
+  "criadoEm": "2026-02-07",
+  "descricao": "As Bacias Granito Preto combinam resistência e elegância em uma peça artesanal versátil e atemporal. Com acabamento que remete ao granito, são ideais para compor jardins, áreas externas e ambientes internos com um toque moderno e sofisticado.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 9cm x 43cm | Modelo 2 – 12cm x 34cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada bacia única."
+
+  },
+
+  "img16": {
+    "id": 16,
+    "titulo": "Bacias Granito Cinza Lisa",
+    "categoria": ["bacia", "granito"],
+    "slug": "bacias-granito-cinza-lisa",
+    "variacoes": [
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 1",
+        "preco": 55.00
+      },
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 2",
+        "preco": 35.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 1",
+        "preco": 70.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 2",
+        "preco": 50.00
+      }
+    ],
+    "cor": ["granito cinza"],
+    "desenho": ["liso", "granito"],
+    "imagens": [
+      "/images/img_edit/img16"
+    ],
+    "medidas": [
+      {
+        "modelo": "Modelo 2",
+        "dimensoes": "13cm x 34cm"
+      },
+      {
+        "modelo": "Modelo 1",
+        "dimensoes": "15cm x 43cm"
+      }
+    ],
+
+    "ativo": true,
+    "criadoEm": "2026-02-07",
+    "descricao": "As Bacias Granito Cinza Lisa trazem um visual moderno e sofisticado, combinando a elegância do efeito granito com um acabamento liso e versátil. São ideais para compor jardins, varandas e ambientes internos, valorizando plantas e decorações com um toque contemporâneo.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 15cm x 43cm | Modelo 2 – 13cm x 34cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada bacia única."
+  },
+
+  "img16.1": {
+    "id": 16,
+    "titulo": "Vaso Abstrato Riscado Baixo",
+    "categoria": ["bacia", "riscado"],
+    "slug": "abstrato-riscado-baixo",
+    "variacoes": [
+      {
+        "acabamento": "Natural",
+        "modelo": "Único",
+        "preco": 30.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Único",
+        "preco": 45.00
+      }
+
+    ],
+    "cor": ["granito cinza"],
+    "desenho": ["liso", "riscado"],
+    "imagens": [
+      "/images/img_edit/img16.1"
+    ],
+    "medidas": [
+      {
+        "modelo": "Único",
+        "dimensoes": "13cm x 20cm"
+      }
+    ],
+    "ativo": true,
+    "criadoEm": "2026-02-07",
+    "descricao": "O Vaso Abstrato Riscado Baixo em cerâmica artesanal combina design moderno e acabamento sofisticado, trazendo o efeito granito cinza aliado a detalhes lisos e riscados que valorizam qualquer ambiente.\n\nSeu formato baixo é ideal para uso como bacia decorativa ou para o cultivo de plantas de pequeno porte, sendo uma excelente opção para composições modernas e elegantes.\n\nVersátil e funcional, é indicado para jardins, varandas, áreas externas e ambientes internos, harmonizando com estilos contemporâneos, rústicos ou minimalistas.\n\nDisponível nos acabamentos Natural e Pintado, permite diferentes combinações decorativas conforme o espaço.\n\nProduzido em cerâmica artesanal, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único e exclusivo."
+  },
+
+  "img16.2": {
+    "id": 16,
+    "titulo": "Bacias Granito Cinza Lisa",
+    "categoria": ["bacia", "granito"],
+    "slug": "bacias-granito-cinza-lisa",
+    "variacoes": [
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 1",
+        "preco": 55.00
+      },
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 2",
+        "preco": 35.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 1",
+        "preco": 70.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 2",
+        "preco": 50.00
+      }
+    ],
+    "cor": ["granito cinza"],
+    "desenho": ["liso", "granito"],
+    "imagens": [
+     "/images/img_edit/img16.2"
+    ],
+    "medidas": [
+      {
+        "modelo": "Modelo 2",
+        "dimensoes": "13cm x 34cm"
+      },
+      {
+        "modelo": "Modelo 1",
+        "dimensoes": "15cm x 43cm"
+      }
+    ],
+    "ativo": false,
+    "criadoEm": "2026-02-07",
+    "descricao": "As Bacias Granito Cinza Lisa trazem um visual moderno e sofisticado, combinando a elegância do efeito granito com um acabamento liso e versátil. São ideais para compor jardins, varandas e ambientes internos, valorizando plantas e decorações com um toque contemporâneo.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 15cm x 43cm | Modelo 2 – 13cm x 34cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada bacia única."
+  },
+    "img16.3": {
+    "id": 16,
+    "titulo": "Bacias Granito Cinza Lisa",
+    "categoria": ["bacia", "granito"],
+    "slug": "bacias-granito-cinza-lisa",
+    "variacoes": [
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 1",
+        "preco": 55.00
+      },
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 2",
+        "preco": 35.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 1",
+        "preco": 70.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 2",
+        "preco": 50.00
+      }
+    ],
+    "cor": ["granito cinza"],
+    "desenho": ["liso", "granito"],
+    "imagens": [
+      "/images/img_edit/img16.3"
+    ],
+    "medidas": [
+      {
+        "modelo": "Modelo 2",
+        "dimensoes": "13cm x 34cm"
+      },
+      {
+        "modelo": "Modelo 1",
+        "dimensoes": "15cm x 43cm"
+      }
+    ],
+    "ativo": false,
+    "criadoEm": "2026-02-07",
+    "descricao": "As Bacias Granito Cinza Lisa trazem um visual moderno e sofisticado, combinando a elegância do efeito granito com um acabamento liso e versátil. São ideais para compor jardins, varandas e ambientes internos, valorizando plantas e decorações com um toque contemporâneo.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 15cm x 43cm | Modelo 2 – 13cm x 34cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada bacia única."
+
+  },
+    "img16.4": {
+    "id": 16,
+    "titulo": "Bacias Granito Cinza Lisa",
+    "categoria": ["bacia", "granito"],
+    "slug": "bacias-granito-cinza-lisa",
+    "variacoes": [
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 1",
+        "preco": 55.00
+      },
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 2",
+        "preco": 35.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 1",
+        "preco": 70.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 2",
+        "preco": 50.00
+      }
+    ],
+    "cor": ["granito cinza"],
+    "desenho": ["liso", "granito"],
+    "imagens": [
+      "/images/img_edit/img16.4"
+    ],
+    "medidas": [
+      {
+        "modelo": "Modelo 2",
+        "dimensoes": "13cm x 34cm"
+      },
+      {
+        "modelo": "Modelo 1",
+        "dimensoes": "15cm x 43cm"
+      }
+    ],
+    "ativo": false,
+    "criadoEm": "2026-02-07",
+    "descricao": "As Bacias Granito Cinza Lisa trazem um visual moderno e sofisticado, combinando a elegância do efeito granito com um acabamento liso e versátil. São ideais para compor jardins, varandas e ambientes internos, valorizando plantas e decorações com um toque contemporâneo.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 15cm x 43cm | Modelo 2 – 13cm x 34cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada bacia única."
+
+  },
+    "img16.5": {
+    "id": 16,
+    "titulo": "Bacias Granito Cinza Lisa",
+    "categoria": ["bacia", "granito"],
+    "slug": "bacias-granito-cinza-lisa",
+    "variacoes": [
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 1",
+        "preco": 55.00
+      },
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 2",
+        "preco": 35.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 1",
+        "preco": 70.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 2",
+        "preco": 50.00
+      }
+    ],
+    "cor": ["granito cinza"],
+    "desenho": ["liso", "granito"],
+    "imagens": [
+      "/images/img_edit/img16.5"
+    ],
+    "medidas": [
+      {
+        "modelo": "Modelo 2",
+        "dimensoes": "13cm x 34cm"
+      },
+      {
+        "modelo": "Modelo 1",
+        "dimensoes": "15cm x 43cm"
+      }
+    ],
+    "ativo": false,
+    "criadoEm": "2026-02-07",
+    "descricao": "As Bacias Granito Cinza Lisa trazem um visual moderno e sofisticado, combinando a elegância do efeito granito com um acabamento liso e versátil. São ideais para compor jardins, varandas e ambientes internos, valorizando plantas e decorações com um toque contemporâneo.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 15cm x 43cm | Modelo 2 – 13cm x 34cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada bacia única."
+  },
+
+
+  "img17": {
+    "id": 17,
+    "titulo": "Vasos Colonial Alto Envelhecido Madeira",
+  "categoria": ["alto", "envelhecido"],
+  "slug": "vasos-colonial-alto-envelhecido-madeira",
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 45.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 30.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 60.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 45.00
+    }
+  ],
+  "cor": ["envelhecido madeira"],
+  "desenho": ["colonial", "envelhecido"],
+  "imagens": [
+    "/images/img_edit/img17"
+  ],
+  "medidas": [
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "25cm x 27cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "34cm x 34cm"
+    }
+  ],
+  "ativo": true,
+  "criadoEm": "2026-02-07",
+  "descricao": "Os Vasos Colonial Alto Envelhecido Madeira combinam imponência e rusticidade em uma peça artesanal cheia de personalidade. Com design colonial e acabamento que remete à madeira envelhecida, são ideais para destacar plantas em jardins, varandas e áreas internas, trazendo um toque clássico e acolhedor ao ambiente.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 34cm x 34cm | Modelo 2 – 25cm x 27cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+
+  },
+
+  "img18": {
+    "id": 18,
+    "titulo": "Vasos Envelhecido Madeira",
+  "categoria": ["alto", "envelhecido"],
+  "slug": "vasos-colonial-alto-envelhecido-madeira-2",
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 45.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 30.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 60.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 45.00
+    }
+  ],
+  "cor": ["envelhecido madeira"],
+  "desenho": ["colonial", "envelhecido"],
+  "imagens": [
+    "/images/img_edit/img18"
+  ],
+  "medidas": [
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "25cm x 25cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "29cm x 29cm"
+    }
+  ],
+  "ativo": true,
+  "criadoEm": "2026-02-07",
+  "descricao": "Os Vasos Envelhecido Madeira trazem um visual rústico e elegante, com acabamento que remete à textura da madeira envelhecida. Produzidos artesanalmente, são perfeitos para valorizar plantas e compor ambientes internos e externos com um toque acolhedor e atemporal.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 29cm x 29cm | Modelo 2 – 25cm x 25cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+
+  },
+
+  "img19": {
+    "id": 19,
+    "titulo": "Vasos Cilindro Bege Caramelo",
+  "categoria": ["vaso"],
+  "slug": "vasos-cilindro-bege-caramelo",
+  "variacoes": [
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 1",
+      "preco": 50.00
+    },
+    {
+      "acabamento": "Natural",
+      "modelo": "Modelo 2",
+      "preco": 30.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 1",
+      "preco": 65.00
+    },
+    {
+      "acabamento": "Pintado",
+      "modelo": "Modelo 2",
+      "preco": 45.00
+    }
+  ],
+  "cor": ["bege caramelo"],
+  "desenho": ["cilindro"],
+  "imagens": [
+    "/images/img_edit/img19"
+  ],
+  "medidas": [
+    {
+      "modelo": "Modelo 2",
+      "dimensoes": "23cm x 25cm"
+    },
+    {
+      "modelo": "Modelo 1",
+      "dimensoes": "28cm x 28cm"
+    }
+  ],
+  "ativo": true,
+  "criadoEm": "2026-02-07",
+  "descricao": "Os Vasos Cilindro Bege Caramelo combinam design moderno e tons acolhedores em uma peça artesanal versátil e elegante. Com formato cilíndrico e acabamento em bege caramelo, são ideais para compor jardins, varandas e ambientes internos com leveza e sofisticação.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 28cm x 28cm | Modelo 2 – 23cm x 25cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+
+  },
+
+  "img20": {
+    "id": 20,
+     "titulo": "Vaso Tombado Bege Caramelo",
+    "categoria": ["vaso"],
+    "slug": "vaso-tombado-bege-caramelo",
+    "variacoes": [
+        {
+        "acabamento": "Natural",
+        "modelo": "Único",
+        "preco": 65.00
+        },
+        {
+        "acabamento": "Pintado",
+        "modelo": "Único",
+        "preco": 80.00
+        }
+    ],
+    "cor": ["bege caramelo"],
+    "desenho": ["tombado"],
+    "imagens": [
+        "/images/img_edit/img20"
+    ],
+    "medidas": [
+        {
+        "modelo": "Único",
+        "dimensoes": "33cm x 36cm"
+        }
+    ],
+    "ativo": true,
+    "criadoEm": "2026-02-07",
+    "descricao": "O Vaso Tombado Bege Caramelo traz um design diferenciado e cheio de personalidade, ideal para criar composições criativas e modernas. Seu formato tombado valoriza plantas e flores de maneira única, enquanto o tom bege caramelo adiciona aconchego e sofisticação ao ambiente.\n\nMaterial: Cerâmica artesanal\nModelo e Medidas: Modelo Único – 33cm x 36cm\nAcabamentos: Natural ou Pintado\n\nPor ser artesanal, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+
+    },
+
+  "img21": {
+      "id": 21,
+      "titulo": "Vasos Envelhecido Madeira",
+      "categoria": ["vaso", "envelhecido"],
+      "slug": "vasos-envelhecido-madeira2",
+      "variacoes": [
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 1",
+        "preco": 60.00
+      },
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 2",
+        "preco": 50.00
+      },
+      {
+        "acabamento": "Natural",
+        "modelo": "Modelo 3",
+        "preco": 30.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 1",
+        "preco": 75.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 2",
+        "preco": 65.00
+      },
+      {
+        "acabamento": "Pintado",
+        "modelo": "Modelo 3",
+        "preco": 45.00
+      }
+        
+      ],
+      "medidas": [
+          
+          {
+          "modelo": "Modelo 3",
+          "dimensoes": "25cm x 25cm"
+        },
+        {
+          "modelo": "Modelo 2",
+          "dimensoes": "29cm x 29cm"
+          },
+         {
+          "modelo": "Modelo 1",
+          "dimensoes": "34cm x 34cm"
+          }
+    ],
+
+    "cor": ["envelhecido madeira"],
+    "desenho": ["rústico", "envelhecido"],
+    "imagens": [
+        "/images/img_edit/img21"
+    ],
+    "ativo": true,
+    "criadoEm": "2026-02-07",
+    "descricao": "Os Vasos Envelhecido Madeira combinam charme rústico e elegância em peças artesanais que valorizam qualquer ambiente. Com acabamento que remete à madeira envelhecida, trazem um visual acolhedor e atemporal, ideal para jardins, varandas e espaços internos.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 34cm x 34cm | Modelo 2 – 29cm x 29cm | Modelo 3 – 25cm x 25cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+
+    },
+
+  "img22": {
+    "id": 22,
+    "titulo": "Vasos Granito Cinza",
+    "categoria": ["granito"],
+    "slug": "vasos-granito-cinza",
+    "variacoes": [
+      {
+        "modelo": "Modelo 1",
+        "acabamento": "Natural",
+        "preco": 35.00 
+      },
+      {
+        "modelo": "Modelo 2",
+        "acabamento": "Natural",
+        "preco": 35.00
+      },
+      {
+        "modelo": "Modelo 3",
+        "acabamento": "Natural",
+        "preco": 35.00 
+      },
+      {
+        "modelo": "Modelo 1",
+        "acabamento": "Pintado",
+        "preco": 50.00 
+      },
+      {
+        "modelo": "Modelo 2",
+        "acabamento": "Pintado",
+        "preco":  50.00
+      },
+      {
+        "modelo": "Modelo 3",
+        "acabamento": "Pintado",
+        "preco": 50.00
+      }
+    ],
+    "medidas": [
+          {
+          "modelo": "Modelo 1",
+          "dimensoes": "25cm x 27cm"
+          },
+          {
+          "modelo": "Modelo 2",
+          "dimensoes": "25cm x 26cm"
+          },
+          {
+          "modelo": "Modelo 3",
+          "dimensoes": "22cm x 27cm"
+          }
+      ],
+    "cor": ["granito cinza"],
+    "desenho": ["granito"],
+    "imagens": [
+      "/images/img_edit/img22"
+    ],
+    "ativo": true,
+    "criadoEm": "2026-02-07",
+    "descricao": "Os Vasos Granito Cinza unem versatilidade e sofisticação em peças artesanais que valorizam qualquer espaço. Com acabamento que remete ao granito cinza, oferecem um visual moderno e elegante, ideal para jardins, varandas e ambientes internos.\n\nMaterial: Cerâmica artesanal\nModelos e Medidas: Modelo 1 – 25cm x 27cm | Modelo 2 – 25cm x 26cm | Modelo 3 – 22cm x 27cm\nAcabamentos: Natural ou Pintado\n\nPor serem artesanais, cada peça pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso único."
+
+    },
+   "img23": {
+    "id": 22,
+    "titulo": "Vaso Lóris",
+    "categoria": ["granito", "liso", "loris"],
+    "slug": "vasos-granito-cinza",
+    "variacoes": [
+      {
+        "modelo": "Único",
+        "acabamento": "Natural",
+        "preco": 20.00 
+      },
+      {
+        "modelo": "Único",
+        "acabamento": "Pintado",
+        "preco": 30.00
+      }
+    ],
+    "medidas": [
+          {
+          "modelo": "Único",
+          "dimensoes": "12cm x 16cm"
+          }
+         
+      ],
+    "cor": ["granito cinza"],
+    "desenho": ["granito"],
+    "imagens": [
+      "/images/img_edit/img23"
+    ],
+    "ativo": true,
+    "criadoEm": "2026-02-07",
+    "descricao": "O Vaso Lóris traz um design elegante e atemporal, valorizando o efeito granito cinza em uma peça versátil e sofisticada. Ideal para compor jardins, varandas e ambientes internos, destaca plantas e arranjos com um toque moderno e natural.\n\nMaterial: Cerâmica artesanal\nModelo e Medidas: Modelo Único – 12cm x 16cm\nAcabamentos: Natural ou Pintado\n\nPor ser uma peça artesanal, pode apresentar pequenas variações de tonalidade e textura, tornando cada vaso exclusivo e cheio de personalidade."
+    }
+
+}
+
+

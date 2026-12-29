@@ -1,0 +1,19 @@
+/* O arquivo da logo tem bastante margem vazia em volta.
+   Aqui só enquadramos o desenho; a imagem original não é alterada. */
+.logo {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  overflow: hidden;
+  height: var(--altura-logo);
+  width: calc(var(--altura-logo) * 1.359);
+}
+
+.logo img {
+  position: absolute;
+  height: 192.5%;
+  width: auto;
+  max-width: none;
+  left: -54.6%;
+  top: -39.85%;
+}

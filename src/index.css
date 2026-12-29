@@ -1,0 +1,57 @@
+:root {
+  /* Cores tiradas dos esmaltes dos vasos e da logo */
+  --esmalte-claro: #e4ebe7;
+  --manganes: #2b1d18;
+  --celadon: #24423f;
+  --oliva: #394322;
+  --oxido: #4b2419;
+  --caramelo: #de8b47;
+  --caramelo-claro: #eda163;
+
+  --fonte-titulo: 'Young Serif', Georgia, serif;
+  --fonte-texto: 'Hanken Grotesk', system-ui, sans-serif;
+
+  --margem: clamp(1.25rem, 5vw, 4.5rem);
+  --altura-menu: 6.75rem;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --altura-menu: 5.75rem;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--esmalte-claro);
+  color: var(--manganes);
+  font-family: var(--fonte-texto);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--caramelo);
+  outline-offset: 3px;
+}

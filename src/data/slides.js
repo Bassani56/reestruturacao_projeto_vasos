@@ -1,0 +1,56 @@
+import { INSTAGRAM, linkWhatsApp } from './contato.js'
+
+/*
+  Para editar o carrossel, mexa só neste arquivo.
+  - fundo: cor da faixa (variáveis em index.css)
+  - fotos: uma ou duas imagens da pasta public
+  - foco: parte da foto que fica visível no recorte (object-position)
+*/
+export const slides = [
+  {
+    id: 'atacado',
+    fundo: 'var(--manganes)',
+    titulo: 'Vasos de cerâmica no atacado em Curitiba',
+    texto: 'Direto de quem produz, com preços especiais por volume.',
+    botao: 'Solicitar orçamento',
+    link: linkWhatsApp('Olá! Gostaria de solicitar orçamento para vasos em quantidade.'),
+    fotos: [
+      { src: '/fundo.webp', alt: 'Prateleiras cheias de vasos de cerâmica esmaltados', foco: '50% 40%' },
+    ],
+  },
+  {
+    id: 'projetos',
+    fundo: 'var(--celadon)',
+    titulo: 'Vasos em quantidade para o seu projeto de paisagismo',
+    texto: 'Atendemos paisagistas, arquitetos, construtoras e condomínios.',
+    botao: 'Falar sobre um projeto',
+    link: linkWhatsApp('Olá! Tenho um projeto e gostaria de orçamento para vasos em quantidade.'),
+    fotos: [
+      { src: '/images/img_edit/img3/charuto_alto2.webp', alt: 'Dois vasos charuto altos, verde-claros, com flores', foco: '50% 62%' },
+      { src: '/images/img_edit/img4/cilindro_alto2.webp', alt: 'Vaso cilindro alto preto com folhagem', foco: '50% 40%' },
+    ],
+  },
+  {
+    id: 'revenda',
+    fundo: 'var(--oliva)',
+    titulo: 'Preço de fábrica para floriculturas e revendedores',
+    texto: 'Modelos variados para abastecer a sua loja, do vaso mini à fonte de jardim.',
+    botao: 'Consultar preço de revenda',
+    link: linkWhatsApp('Olá! Tenho uma loja e gostaria de consultar os preços para revenda.'),
+    fotos: [
+      { src: '/jarros-granito.webp', alt: 'Três jarros de cerâmica com acabamento granito, em tamanhos diferentes', foco: '50% 95%' },
+    ],
+  },
+  {
+    id: 'artesanal',
+    fundo: 'var(--oxido)',
+    titulo: 'Feitos à mão, um por um, do barro ao acabamento',
+    texto: 'Moldados no torno, pintados com pincel e queimados. Nenhuma peça sai igual à outra.',
+    botao: 'Ver peças no Instagram',
+    link: INSTAGRAM,
+    fotos: [
+      { src: '/images/img_edit/img2/bacia_alta_env_bril3.webp', alt: 'Bacia de cerâmica clara com suculentas', foco: '50% 70%' },
+      { src: '/images/img_edit/img8/tombado2.webp', alt: 'Vaso tombado com flores em um jardim', foco: '50% 45%' },
+    ],
+  },
+]

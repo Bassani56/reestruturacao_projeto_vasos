@@ -1,0 +1,3344 @@
+[
+  {
+    "_id": "6a1c77dc2e67ef8cbf9ad474",
+    "ativo": true,
+    "titulo_geral": "Vaso tombado Verde com marrom",
+    "descricao": "O Vaso tombado e uma peca artesanal em ceramica, produzida a mao pela Casa do Oleiro em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 24x30\n• Acabamentos: verde com marrom, amadeirado\n• Estilo: tombado, esmaltado\n• Valor: R$ 54,90\n\nPerfeito para decoracao de varandas, salas e areas externas.\n\nCada unidade e unica devido ao processo artesanal de producao.\n\nO design tombado cria um efeito visual diferenciado, ideal para composicoes criativas em jardins e varandas.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395603496-cropped-1784395606687.webp",
+        "filename": "1784395603496-cropped-1784395606687.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780874702224-WhatsApp Image 2026-05-26 at 22.41.13.jpeg",
+        "filename": "1780874702224-WhatsApp Image 2026-05-26 at 22.41.13.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780874702267-WhatsApp Image 2026-05-26 at 22.41.14.jpeg",
+        "filename": "1780874702267-WhatsApp Image 2026-05-26 at 22.41.14.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "natural",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250587034-WhatsApp Image 2026-05-09 at 15.52.43 (1).jpeg",
+            "filename": "1780250587034-WhatsApp Image 2026-05-09 at 15.52.43 (1).jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "Verde com Marrom",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780657862043-WhatsApp Image 2026-05-26 at 22.41.13 (1).jpeg",
+            "filename": "1780657862043-WhatsApp Image 2026-05-26 at 22.41.13 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780657862191-WhatsApp Image 2026-05-26 at 22.41.13.jpeg",
+            "filename": "1780657862191-WhatsApp Image 2026-05-26 at 22.41.13.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780657862243-WhatsApp Image 2026-05-26 at 22.41.14.jpeg",
+            "filename": "1780657862243-WhatsApp Image 2026-05-26 at 22.41.14.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "amadeirado",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658132554-tombado.webp",
+            "filename": "1780658132554-tombado.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 24,
+          "largura": 30
+        },
+        "id": "new-1780657583378",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "verde com marrom",
+        "desenho": null,
+        "tamanho": "24x30",
+        "preco": 54.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 24,
+          "largura": 30
+        },
+        "id": "new-1780657949193",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "amadeirado",
+        "desenho": null,
+        "tamanho": "24x30",
+        "preco": 54.9
+      }
+    ],
+    "__v": 0,
+    "categorias": [
+      "tombado",
+      "esmaltado"
+    ],
+    "ordem": 1,
+    "updatedAt": "2026-07-18T17:26:45.760Z",
+    "codigo": "d474",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1c78a52e67ef8cbf9ad475",
+    "ativo": true,
+    "titulo_geral": "Terrário Bege com marrom",
+    "descricao": "Feito a mao em ceramica pela Casa do Oleiro, o Terrário  traz personalidade e charme para qualquer ambiente.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 12x24\n• Acabamentos: bege com marrom\n• Estilo: terrario, baixo, esmaltado\n• Valor: R$ 39,90\n\nOtimo para dar destaque a plantas medias e composicoes botanicas.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250786881-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg",
+        "filename": "1780250786881-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250787839-WhatsApp Image 2026-05-26 at 22.39.05.jpeg",
+        "filename": "1780250787839-WhatsApp Image 2026-05-26 at 22.39.05.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788013-WhatsApp Image 2026-05-26 at 22.39.06.jpeg",
+        "filename": "1780250788013-WhatsApp Image 2026-05-26 at 22.39.06.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "bege",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788200-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg",
+            "filename": "1780250788200-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788377-WhatsApp Image 2026-05-26 at 22.39.05.jpeg",
+            "filename": "1780250788377-WhatsApp Image 2026-05-26 at 22.39.05.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788551-WhatsApp Image 2026-05-26 at 22.39.06.jpeg",
+            "filename": "1780250788551-WhatsApp Image 2026-05-26 at 22.39.06.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "bege com marrom",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658773008-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg",
+            "filename": "1780658773008-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658773152-WhatsApp Image 2026-05-26 at 22.39.05.jpeg",
+            "filename": "1780658773152-WhatsApp Image 2026-05-26 at 22.39.05.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658773208-WhatsApp Image 2026-05-26 at 22.39.06.jpeg",
+            "filename": "1780658773208-WhatsApp Image 2026-05-26 at 22.39.06.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 24
+        },
+        "id": "bege-12x24",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "bege com marrom",
+        "desenho": "liso",
+        "tamanho": "12x24",
+        "preco": 39.9
+      }
+    ],
+    "__v": 0,
+    "categorias": [
+      "terrario",
+      "baixo",
+      "esmaltado"
+    ],
+    "ordem": 21,
+    "updatedAt": "2026-07-18T17:25:02.130Z",
+    "codigo": "d475",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "destaque": false,
+    "_id": "6a1c79192e67ef8cbf9ad476",
+    "ativo": true,
+    "titulo_geral": "Terrário Vermelho com preto",
+    "descricao": "Peca artesanal da Casa do Oleiro, o Terrário e produzido em ceramica com acabamento cuidadoso.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 9x19, 12x23\n• Acabamentos: vermelho com preto\n• Estilo: terrario, baixo, esmaltado\n• Valor: de R$ 32,90 a R$ 41,90\n\nIdeal para compor ambientes internos e externos com elegancia.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811288169-ChatGPT Image 18 de jun. de 2026, 21_53_36.png",
+        "filename": "1783811288169-ChatGPT Image 18 de jun. de 2026, 21_53_36.png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811306003-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (56).png",
+        "filename": "1783811306003-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (56).png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811311743-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (57).png",
+        "filename": "1783811311743-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (57).png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811374842-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (58).png",
+        "filename": "1783811374842-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (58).png"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "vermelho",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250904932-WhatsApp Image 2026-05-26 at 22.35.08.jpeg",
+            "filename": "1780250904932-WhatsApp Image 2026-05-26 at 22.35.08.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250905107-WhatsApp Image 2026-05-26 at 22.35.09.jpeg",
+            "filename": "1780250905107-WhatsApp Image 2026-05-26 at 22.35.09.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "amarelo",
+        "imagens": []
+      },
+      {
+        "cor": "vermelho com preto",
+        "imagens": []
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 9,
+          "largura": 19
+        },
+        "id": "vermelho-9x19",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vermelho com preto",
+        "desenho": "liso",
+        "tamanho": "9x19",
+        "preco": 32.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 23
+        },
+        "id": "new-1780658480567",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vermelho com preto",
+        "desenho": null,
+        "tamanho": "12x23",
+        "preco": 41.9
+      }
+    ],
+    "__v": 0,
+    "categorias": [
+      "terrario",
+      "baixo",
+      "esmaltado"
+    ],
+    "ordem": 19,
+    "updatedAt": "2026-07-18T17:25:03.071Z"
+  },
+  {
+    "_id": "6a1c79812e67ef8cbf9ad477",
+    "ativo": true,
+    "titulo_geral": "Terrário",
+    "descricao": "O Terrário  e um vaso decorativo artesanal feito em ceramica, ideal para quem busca pecas unicas.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 12x22\n• Acabamentos: marrom com verde\n• Estilo: terrario, baixo\n• Valor: R$ 39,90\n\nIndicado para plantas ornamentais, suculentas e arranjos decorativos.\n\nO acabamento manual garante exclusividade em cada peca produzida.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251008103-WhatsApp Image 2026-05-26 at 22.20.54 (1).jpeg",
+        "filename": "1780251008103-WhatsApp Image 2026-05-26 at 22.20.54 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251009188-WhatsApp Image 2026-05-26 at 22.20.54.jpeg",
+        "filename": "1780251009188-WhatsApp Image 2026-05-26 at 22.20.54.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "verde",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251009513-WhatsApp Image 2026-05-26 at 22.20.54 (1).jpeg",
+            "filename": "1780251009513-WhatsApp Image 2026-05-26 at 22.20.54 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251009683-WhatsApp Image 2026-05-26 at 22.20.54.jpeg",
+            "filename": "1780251009683-WhatsApp Image 2026-05-26 at 22.20.54.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 22
+        },
+        "id": "verde-12x22",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "marrom com verde",
+        "desenho": "liso",
+        "tamanho": "12x22",
+        "preco": 39.9
+      }
+    ],
+    "__v": 0,
+    "categorias": [
+      "terrario",
+      "baixo"
+    ],
+    "ordem": 20,
+    "updatedAt": "2026-07-18T17:25:03.169Z",
+    "codigo": "d477",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1c8824e32559cb2ffd4edb",
+    "ativo": true,
+    "titulo_geral": "Vaso Abstrato Riscado",
+    "categorias": [
+      "baixo",
+      "terrario",
+      "abstrato",
+      "granito"
+    ],
+    "descricao": "Com producao artesanal em ceramica, o Vaso Abstrato Riscado da Casa do Oleiro valoriza espacos com autenticidade.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 13x18, 16x23\n• Acabamentos: granito\n• Estilo: baixo, terrario, abstrato, granito\n• Valor: de R$ 34,90 a R$ 47,90\n\nUma opcao sofisticada para paisagismo e decoracao residencial.\n\nProduto com identidade propria, resultado do cuidado artesanal em cada etapa.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.\n\nO acabamento em granito confere um aspecto sofisticado e contemporaneo a peca.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121381604-cropped-1784121380806.webp",
+        "filename": "1784121381604-cropped-1784121380806.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121387506-cropped-1784121386745.webp",
+        "filename": "1784121387506-cropped-1784121386745.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121392415-cropped-1784121391679.webp",
+        "filename": "1784121392415-cropped-1784121391679.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "granito",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121399499-cropped-1784121398688.webp",
+            "filename": "1784121399499-cropped-1784121398688.webp"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121405673-cropped-1784121404931.webp",
+            "filename": "1784121405673-cropped-1784121404931.webp"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121410443-cropped-1784121409830.webp",
+            "filename": "1784121410443-cropped-1784121409830.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 13,
+          "largura": 18
+        },
+        "id": "granito-13x34",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "granito",
+        "desenho": "riscado",
+        "tamanho": "13x18",
+        "preco": 34.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 16,
+          "largura": 23
+        },
+        "id": "granito-15x43",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "granito",
+        "desenho": "riscado",
+        "tamanho": "16x23",
+        "preco": 47.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 31,
+    "codigo": "4edb",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.129Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1cbe19ccc3a74141dc182d",
+    "ativo": true,
+    "titulo_geral": "Fonte",
+    "categorias": [
+      "alto"
+    ],
+    "descricao": "Da linha artesanal da Casa do Oleiro, o Fonte combina ceramica de qualidade com design feito a mao.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 110x46\n• Acabamentos: natural, granito, vernis\n• Estilo: alto\n• Valor: de R$ 300,00 a R$ 400,00\n\nVersatil para uso em jardins, escritorios e espacos de convivencia.\n\nCada unidade e unica devido ao processo artesanal de producao.\n\nSeu formato alto proporciona presenca marcante em corredores, entradas e cantos de destaque.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268566039-1000197240.jpg",
+        "filename": "1780268566039-1000197240.jpg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268566276-1000197237.jpg",
+        "filename": "1780268566276-1000197237.jpg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "granito",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268567467-1000197237.jpg",
+            "filename": "1780268567467-1000197237.jpg"
+          }
+        ]
+      },
+      {
+        "cor": "vernis",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268568480-1000197240.jpg",
+            "filename": "1780268568480-1000197240.jpg"
+          }
+        ]
+      },
+      {
+        "cor": "natural",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783967669746-Design sem nome.png",
+            "filename": "1783967669746-Design sem nome.png"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 110,
+          "largura": 46
+        },
+        "id": "natural-110x46",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "natural",
+        "desenho": "liso",
+        "tamanho": "110x46",
+        "preco": 300
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 110,
+          "largura": 46
+        },
+        "id": "granito-110x46",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "granito",
+        "desenho": "liso",
+        "tamanho": "110x46",
+        "preco": 400
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 110,
+          "largura": 46
+        },
+        "id": "vernis-110x46",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vernis",
+        "desenho": "liso",
+        "tamanho": "110x46",
+        "preco": 350
+      }
+    ],
+    "__v": 0,
+    "ordem": 39,
+    "updatedAt": "2026-07-18T17:25:03.111Z",
+    "codigo": "182d",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1d673fafdd46111545c55b",
+    "ativo": true,
+    "titulo_geral": "Vasos Reto Barril Escovado",
+    "categorias": [],
+    "descricao": "O Vasos Reto Barril Escovado e uma peca exclusiva em ceramica, moldada e pintada artesanalmente em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 28x28\n• Acabamentos: vernis\n• Valor: R$ 44,90\n\nCombina com ambientes modernos, rusticos e minimalistas.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395050496-cropped-1784395054378.webp",
+        "filename": "1784395050496-cropped-1784395054378.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784120306437-cropped-1784120305686.webp",
+        "filename": "1784120306437-cropped-1784120305686.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "natural",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780311869462-instagram3.jpeg",
+            "filename": "1780311869462-instagram3.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "vernis",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780311922627-instagram1.webp",
+            "filename": "1780311922627-instagram1.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 28,
+          "largura": 28
+        },
+        "id": "vernis-28x28",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vernis",
+        "desenho": "escovado",
+        "tamanho": "28x28",
+        "preco": 44.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 37,
+    "codigo": "c55b",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.202Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1d708371099a707e1c4156",
+    "ativo": true,
+    "titulo_geral": "Vasos Parede Babado com Prato",
+    "categorias": [
+      "baixo",
+      "com prato"
+    ],
+    "descricao": "O Vasos Parede Babado com Prato e uma peca artesanal em ceramica, produzida a mao pela Casa do Oleiro em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 15x20\n• Acabamentos: azul\n• Estilo: baixo, com prato\n• Valor: R$ 29,90\n\nPerfeito para decoracao de varandas, salas e areas externas.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.\n\nAcompanha prato de ceramica, facilitando o cultivo e protegendo superficies.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395215477-cropped-1784395219245.webp",
+        "filename": "1784395215477-cropped-1784395219245.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783874992662-babado_prato2.png",
+            "filename": "1783874992662-babado_prato2.png"
+          }
+        ]
+      },
+      {
+        "cor": "natural",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783874860845-ChatGPT Image 12 de jul. de 2026, 13_47_39.png",
+            "filename": "1783874860845-ChatGPT Image 12 de jul. de 2026, 13_47_39.png"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 15,
+          "largura": 20
+        },
+        "id": "azul-15x20",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "azul",
+        "desenho": "liso",
+        "tamanho": "15x20",
+        "preco": 29.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 36,
+    "codigo": "4156",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.128Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1d7cd0c34683c29ca79cd9",
+    "ativo": true,
+    "titulo_geral": "Terrario Azul com preto",
+    "categorias": [
+      "baixo",
+      "terrario",
+      "esmaltado"
+    ],
+    "descricao": "Feito a mao em ceramica pela Casa do Oleiro, o Terrario traz personalidade e charme para qualquer ambiente.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 12x22\n• Acabamentos: azul com preto\n• Estilo: baixo, terrario, esmaltado\n• Valor: R$ 39,90\n\nOtimo para dar destaque a plantas medias e composicoes botanicas.\n\nO acabamento manual garante exclusividade em cada peca produzida.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121292006-cropped-1784121290245.webp",
+        "filename": "1784121292006-cropped-1784121290245.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121335203-cropped-1784121333490.webp",
+        "filename": "1784121335203-cropped-1784121333490.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317392199-WhatsApp Image 2026-05-26 at 22.22.19.jpeg",
+            "filename": "1780317392199-WhatsApp Image 2026-05-26 at 22.22.19.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317392278-WhatsApp Image 2026-05-26 at 22.22.20.jpeg",
+            "filename": "1780317392278-WhatsApp Image 2026-05-26 at 22.22.20.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 22
+        },
+        "id": "azul-12x22",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "azul com preto",
+        "desenho": "liso",
+        "tamanho": "12x22",
+        "preco": 39.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 23,
+    "codigo": "9cd9",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.021Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1d7dab3c2695fcbd24ca91",
+    "ativo": true,
+    "titulo_geral": "Terrario Amarelo com preto",
+    "categorias": [
+      "baixo",
+      "terrario",
+      "esmaltado"
+    ],
+    "descricao": "Peca artesanal da Casa do Oleiro, o Terrario e produzido em ceramica com acabamento cuidadoso.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 11x19, 17x24\n• Acabamentos: amarelo com preto\n• Estilo: baixo, terrario, esmaltado\n• Valor: de R$ 32,90 a R$ 41,90\n\nIdeal para compor ambientes internos e externos com elegancia.\n\nProduto com identidade propria, resultado do cuidado artesanal em cada etapa.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132798332-D_NQ_NP_2X_757168-MLA113054292159_062026-F-vaso-de-granito-terrario-para-plantas-e-jardim-24x16-cm.webp",
+        "filename": "1781132798332-D_NQ_NP_2X_757168-MLA113054292159_062026-F-vaso-de-granito-terrario-para-plantas-e-jardim-24x16-cm.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132802573-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg",
+        "filename": "1781132802573-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132802691-WhatsApp Image 2026-05-26 at 22.21.41.jpeg",
+        "filename": "1781132802691-WhatsApp Image 2026-05-26 at 22.21.41.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "amarelo",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317610649-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg",
+            "filename": "1780317610649-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317610733-WhatsApp Image 2026-05-26 at 22.21.41.jpeg",
+            "filename": "1780317610733-WhatsApp Image 2026-05-26 at 22.21.41.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "amarelo com preto",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658399383-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg",
+            "filename": "1780658399383-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658399561-WhatsApp Image 2026-05-26 at 22.21.41.jpeg",
+            "filename": "1780658399561-WhatsApp Image 2026-05-26 at 22.21.41.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 11,
+          "largura": 19
+        },
+        "id": "amarelo-11x19",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "amarelo com preto",
+        "desenho": "liso",
+        "tamanho": "11x19",
+        "preco": 32.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 17,
+          "largura": 24
+        },
+        "id": "new-1780658370056",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "amarelo com preto",
+        "desenho": null,
+        "tamanho": "17x24",
+        "preco": 41.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 25,
+    "updatedAt": "2026-07-18T17:25:03.175Z",
+    "codigo": "ca91",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1f75b1706018478ec2ea1d",
+    "ativo": true,
+    "titulo_geral": "Vaso de Granito Cuia com Terrário",
+    "categorias": [
+      "baixo",
+      "terrario",
+      "com prato",
+      "granito"
+    ],
+    "descricao": "O Vaso de Granito Cuia com Terrário e um vaso decorativo artesanal feito em ceramica, ideal para quem busca pecas unicas.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 8x14\n• Acabamentos: Cinza Claro\n• Estilo: baixo, terrario, com prato, granito\n• Valor: R$ 37,90\n\nIndicado para plantas ornamentais, suculentas e arranjos decorativos.\n\nCada unidade e unica devido ao processo artesanal de producao.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.\n\nAcompanha prato de ceramica, facilitando o cultivo e protegendo superficies.\n\nO acabamento em granito confere um aspecto sofisticado e contemporaneo a peca.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121492794-cropped-1784121492101.webp",
+        "filename": "1784121492794-cropped-1784121492101.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121497511-cropped-1784121496870.webp",
+        "filename": "1784121497511-cropped-1784121496870.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121508227-cropped-1784121507418.webp",
+        "filename": "1784121508227-cropped-1784121507418.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "granito",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446641115-1.1.jpeg",
+            "filename": "1780446641115-1.1.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446641200-1.2.jpeg",
+            "filename": "1780446641200-1.2.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446641243-1.3.jpeg",
+            "filename": "1780446641243-1.3.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 8,
+          "largura": 14
+        },
+        "id": "granito-24x16",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": "granito",
+        "tamanho": "8x14",
+        "preco": 37.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 33,
+    "codigo": "ea1d",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.222Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1f7676706018478ec2ea1e",
+    "ativo": true,
+    "titulo_geral": "Vaso de Granito Cuia Terrário Duplo",
+    "categorias": [
+      "baixo",
+      "granito",
+      "abstrato",
+      "terrario",
+      "com prato"
+    ],
+    "descricao": "Com producao artesanal em ceramica, o Vaso de Granito Cuia Terrário Duplo da Casa do Oleiro valoriza espacos com autenticidade.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 7x28, 8x14\n• Acabamentos: Cinza Claro\n• Estilo: baixo, granito, abstrato, terrario, com prato\n• Valor: de R$ 26,90 a R$ 37,90\n\nUma opcao sofisticada para paisagismo e decoracao residencial.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.\n\nAcompanha prato de ceramica, facilitando o cultivo e protegendo superficies.\n\nO acabamento em granito confere um aspecto sofisticado e contemporaneo a peca.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121524206-cropped-1784121523427.webp",
+        "filename": "1784121524206-cropped-1784121523427.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121528352-cropped-1784121527881.webp",
+        "filename": "1784121528352-cropped-1784121527881.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121532107-cropped-1784121531389.webp",
+        "filename": "1784121532107-cropped-1784121531389.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "granito",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446837898-1.1(1).jpeg",
+            "filename": "1780446837898-1.1(1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446837995-1.2(1).jpeg",
+            "filename": "1780446837995-1.2(1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446838039-1.3(1).jpeg",
+            "filename": "1780446838039-1.3(1).jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 7,
+          "largura": 28
+        },
+        "id": "granito-7x28",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": "granito",
+        "tamanho": "7x28",
+        "preco": 37.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 8,
+          "largura": 14
+        },
+        "id": "granito-8x14",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": "granito",
+        "tamanho": "8x14",
+        "preco": 26.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 34,
+    "codigo": "ea1e",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.181Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1f7707706018478ec2ea1f",
+    "ativo": true,
+    "titulo_geral": "Vaso Lóris",
+    "categorias": [
+      "baixo",
+      "granito",
+      "abstrato"
+    ],
+    "descricao": "Da linha artesanal da Casa do Oleiro, o Vaso Lóris combina ceramica de qualidade com design feito a mao.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 12x16\n• Acabamentos: Cinza Claro, Cinza Escuro\n• Estilo: baixo, granito, abstrato\n• Valor: R$ 27,90\n\nVersatil para uso em jardins, escritorios e espacos de convivencia.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.\n\nO acabamento em granito confere um aspecto sofisticado e contemporaneo a peca.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121434986-cropped-1784121434210.webp",
+        "filename": "1784121434986-cropped-1784121434210.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121439909-cropped-1784121439158.webp",
+        "filename": "1784121439909-cropped-1784121439158.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121444236-cropped-1784121443584.webp",
+        "filename": "1784121444236-cropped-1784121443584.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121448673-cropped-1784121448069.webp",
+        "filename": "1784121448673-cropped-1784121448069.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "preto",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446980911-2.1.jpeg",
+            "filename": "1780446980911-2.1.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446981007-2.2.jpeg",
+            "filename": "1780446981007-2.2.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "branco",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446982645-3.1.jpeg",
+            "filename": "1780446982645-3.1.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446982739-3.2.jpeg",
+            "filename": "1780446982739-3.2.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "claro",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121454345-cropped-1784121453518.webp",
+            "filename": "1784121454345-cropped-1784121453518.webp"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121458217-cropped-1784121457621.webp",
+            "filename": "1784121458217-cropped-1784121457621.webp"
+          }
+        ]
+      },
+      {
+        "cor": "escuro",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121463593-cropped-1784121462957.webp",
+            "filename": "1784121463593-cropped-1784121462957.webp"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121468509-cropped-1784121467917.webp",
+            "filename": "1784121468509-cropped-1784121467917.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 16
+        },
+        "id": "preto-12x16",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": "granito",
+        "tamanho": "12x16",
+        "preco": 27.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 16
+        },
+        "id": "branco-12x16",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Escuro",
+        "desenho": "granito",
+        "tamanho": "12x16",
+        "preco": 27.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 32,
+    "codigo": "ea1f",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.163Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1f77b6706018478ec2ea20",
+    "ativo": true,
+    "titulo_geral": "Vasos Charuto Alto",
+    "categorias": [
+      "alto"
+    ],
+    "descricao": "O Vasos Charuto Alto e uma peca exclusiva em ceramica, moldada e pintada artesanalmente em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 50x15\n• Acabamentos: natural, Esmalte\n• Estilo: alto\n• Valor: de R$ 150,00 a R$ 250,00\n\nCombina com ambientes modernos, rusticos e minimalistas.\n\nO acabamento manual garante exclusividade em cada peca produzida.\n\nSeu formato alto proporciona presenca marcante em corredores, entradas e cantos de destaque.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447157719-charuto_alto.webp",
+        "filename": "1780447157719-charuto_alto.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "esmaltado",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447158079-charuto_alto.webp",
+            "filename": "1780447158079-charuto_alto.webp"
+          }
+        ]
+      },
+      {
+        "cor": "natural",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783874659257-ChatGPT Image 12 de jul. de 2026, 13_44_11.png",
+            "filename": "1783874659257-ChatGPT Image 12 de jul. de 2026, 13_44_11.png"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 50,
+          "largura": 15
+        },
+        "id": "natural-50x15",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "natural",
+        "desenho": "liso",
+        "tamanho": "50x15",
+        "preco": 150
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 50,
+          "largura": 15
+        },
+        "id": "esmaltado-50x15",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Esmalte",
+        "desenho": "liso",
+        "tamanho": "50x15",
+        "preco": 250
+      }
+    ],
+    "__v": 0,
+    "ordem": 38,
+    "updatedAt": "2026-07-18T17:25:03.220Z",
+    "codigo": "ea20",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1f7a75706018478ec2ea21",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Bege com marrom",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "O Vaso esmaltado e uma peca artesanal em ceramica, produzida a mao pela Casa do Oleiro em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 30x34\n• Acabamentos: bege com marrom\n• Estilo: esmaltado\n• Valor: R$ 98,90\n\nPerfeito para decoracao de varandas, salas e areas externas.\n\nProduto com identidade propria, resultado do cuidado artesanal em cada etapa.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872359251-WhatsApp Image 2026-05-26 at 22.39.47.jpeg",
+        "filename": "1780872359251-WhatsApp Image 2026-05-26 at 22.39.47.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872359127-WhatsApp Image 2026-05-26 at 22.39.47 (1).jpeg",
+        "filename": "1780872359127-WhatsApp Image 2026-05-26 at 22.39.47 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872345604-2conjunto-vasos-de-cermica-esmaltado-bege-com-marrom.webp",
+        "filename": "1780872345604-2conjunto-vasos-de-cermica-esmaltado-bege-com-marrom.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "bege",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447861496-WhatsApp Image 2026-05-26 at 22.39.47 (1).jpeg",
+            "filename": "1780447861496-WhatsApp Image 2026-05-26 at 22.39.47 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447861599-WhatsApp Image 2026-05-26 at 22.39.47.jpeg",
+            "filename": "1780447861599-WhatsApp Image 2026-05-26 at 22.39.47.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 30,
+          "largura": 34
+        },
+        "id": "bege-30x34",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "bege com marrom",
+        "desenho": "liso",
+        "tamanho": "30x34",
+        "preco": 98.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 4,
+    "updatedAt": "2026-07-18T17:25:04.147Z",
+    "codigo": "ea21",
+    "novidade": false,
+    "personalizavel": false,
+    "destaque": false
+  },
+  {
+    "_id": "6a1f7aae706018478ec2ea22",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Bege com marrom Mini",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "Feito a mao em ceramica pela Casa do Oleiro, o Vaso esmaltado traz personalidade e charme para qualquer ambiente.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x16\n• Acabamentos: bege com marrom\n• Estilo: esmaltado\n• Valor: R$ 32,90\n\nOtimo para dar destaque a plantas medias e composicoes botanicas.\n\nCada unidade e unica devido ao processo artesanal de producao.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784391143758-cropped-1784391147314.webp",
+        "filename": "1784391143758-cropped-1784391147314.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873197195-vaso-de-cermica-esmaltado-bege-com-marrom2.jpeg",
+        "filename": "1780873197195-vaso-de-cermica-esmaltado-bege-com-marrom2.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873197245-vaso-de-cermica-esmaltado-bege-com-marrom3.jpeg",
+        "filename": "1780873197245-vaso-de-cermica-esmaltado-bege-com-marrom3.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "bege",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447918370-WhatsApp Image 2026-05-26 at 22.38.23 (1).jpeg",
+            "filename": "1780447918370-WhatsApp Image 2026-05-26 at 22.38.23 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447918450-WhatsApp Image 2026-05-26 at 22.38.23.jpeg",
+            "filename": "1780447918450-WhatsApp Image 2026-05-26 at 22.38.23.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 16
+        },
+        "id": "bege-14x16",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "bege com marrom",
+        "desenho": "liso",
+        "tamanho": "14x16",
+        "preco": 32.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 27,
+    "updatedAt": "2026-07-18T17:25:03.135Z",
+    "codigo": "ea22",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "destaque": false,
+    "_id": "6a1f7ad9706018478ec2ea23",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Vermelho com preto Mini",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "Peca artesanal da Casa do Oleiro, o Vaso esmaltado e produzido em ceramica com acabamento cuidadoso.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x14, 18x18\n• Acabamentos: vermelho com preto\n• Estilo: esmaltado\n• Valor: de R$ 32,90 a R$ 41,90\n\nIdeal para compor ambientes internos e externos com elegancia.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781126837864-Adobe-Express-file.png",
+        "filename": "1781126837864-Adobe-Express-file.png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781126864333-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg",
+        "filename": "1781126864333-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781126864408-WhatsApp Image 2026-05-26 at 22.35.30.jpeg",
+        "filename": "1781126864408-WhatsApp Image 2026-05-26 at 22.35.30.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "bege",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447961232-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg",
+            "filename": "1780447961232-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447961324-WhatsApp Image 2026-05-26 at 22.35.30.jpeg",
+            "filename": "1780447961324-WhatsApp Image 2026-05-26 at 22.35.30.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "vermelho com preto",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658700075-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg",
+            "filename": "1780658700075-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658700227-WhatsApp Image 2026-05-26 at 22.35.30.jpeg",
+            "filename": "1780658700227-WhatsApp Image 2026-05-26 at 22.35.30.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 14
+        },
+        "id": "vermelho-14x14",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vermelho com preto",
+        "desenho": "liso",
+        "tamanho": "14x14",
+        "preco": 32.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 18,
+          "largura": 18
+        },
+        "id": "new-1780658672031",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vermelho com preto",
+        "desenho": null,
+        "tamanho": "18x18",
+        "preco": 41.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 26,
+    "updatedAt": "2026-07-18T17:25:03.171Z"
+  },
+  {
+    "_id": "6a1f7b1d706018478ec2ea24",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Vermelho com preto",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "O Vaso esmaltado e um vaso decorativo artesanal feito em ceramica, ideal para quem busca pecas unicas.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 18x27\n• Acabamentos: vermelho com preto\n• Estilo: esmaltado\n• Valor: R$ 47,90\n\nIndicado para plantas ornamentais, suculentas e arranjos decorativos.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783861994746-ChatGPT Image 18 de jun. de 2026, 22_22_41.png",
+        "filename": "1783861994746-ChatGPT Image 18 de jun. de 2026, 22_22_41.png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783862010145-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (36).png",
+        "filename": "1783862010145-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (36).png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783862010278-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (35).png",
+        "filename": "1783862010278-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (35).png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783862010335-D_NQ_NP_2X_916314-MLB113055904859_062026-F-vaso-esmaltado-em-cermica-18x27-cm-vermelho-com-preto.webp",
+        "filename": "1783862010335-D_NQ_NP_2X_916314-MLB113055904859_062026-F-vaso-esmaltado-em-cermica-18x27-cm-vermelho-com-preto.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "bege",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448029545-WhatsApp Image 2026-05-26 at 22.33.59 (1).jpeg",
+            "filename": "1780448029545-WhatsApp Image 2026-05-26 at 22.33.59 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448029617-WhatsApp Image 2026-05-26 at 22.33.59.jpeg",
+            "filename": "1780448029617-WhatsApp Image 2026-05-26 at 22.33.59.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 18,
+          "largura": 27
+        },
+        "id": "vermelho-18x27",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vermelho com preto",
+        "desenho": "liso",
+        "tamanho": "18x27",
+        "preco": 47.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 17,
+    "updatedAt": "2026-07-18T17:25:04.066Z",
+    "codigo": "ea24",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1f7b54706018478ec2ea25",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Vermelho com preto 24x27",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "Com producao artesanal em ceramica, o Vaso esmaltado da Casa do Oleiro valoriza espacos com autenticidade.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 24x27\n• Acabamentos: vermelho com preto, Verde, Amarelo\n• Estilo: esmaltado\n• Valor: R$ 59,90\n\nUma opcao sofisticada para paisagismo e decoracao residencial.\n\nO acabamento manual garante exclusividade em cada peca produzida.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143152368-cropped-1784143153840.webp",
+        "filename": "1784143152368-cropped-1784143153840.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143163663-cropped-1784143164906.webp",
+        "filename": "1784143163663-cropped-1784143164906.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143170798-cropped-1784143172108.webp",
+        "filename": "1784143170798-cropped-1784143172108.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143190749-cropped-1784143191038.webp",
+        "filename": "1784143190749-cropped-1784143191038.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "vermelho",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448084062-WhatsApp Image 2026-05-26 at 22.33.05 (1).jpeg",
+            "filename": "1780448084062-WhatsApp Image 2026-05-26 at 22.33.05 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448084158-WhatsApp Image 2026-05-26 at 22.33.05.jpeg",
+            "filename": "1780448084158-WhatsApp Image 2026-05-26 at 22.33.05.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "branco",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780449065489-WhatsApp Image 2026-05-21 at 11.54.05 (2).jpeg",
+            "filename": "1780449065489-WhatsApp Image 2026-05-21 at 11.54.05 (2).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780449065612-WhatsApp Image 2026-05-21 at 11.54.05 (3).jpeg",
+            "filename": "1780449065612-WhatsApp Image 2026-05-21 at 11.54.05 (3).jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "Verde",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143268949-cropped-1784143270364.webp",
+            "filename": "1784143268949-cropped-1784143270364.webp"
+          }
+        ]
+      },
+      {
+        "cor": "Amarelo",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143284751-cropped-1784143285988.webp",
+            "filename": "1784143284751-cropped-1784143285988.webp"
+          }
+        ]
+      },
+      {
+        "cor": "natural",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143148393-ChatGPT Image 12 de jul. de 2026, 13_58_09.png",
+            "filename": "1784143148393-ChatGPT Image 12 de jul. de 2026, 13_58_09.png"
+          }
+        ]
+      },
+      {
+        "cor": "vermelho com preto",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143242196-cropped-1784143243551.webp",
+            "filename": "1784143242196-cropped-1784143243551.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 24,
+          "largura": 27
+        },
+        "id": "vermelho-24x27",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "vermelho com preto",
+        "desenho": "liso",
+        "tamanho": "24x27",
+        "preco": 59.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 24,
+          "largura": 27
+        },
+        "id": "new-1783809875519",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Verde",
+        "desenho": null,
+        "tamanho": "24x27",
+        "preco": 59.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 24,
+          "largura": 27
+        },
+        "id": "new-1783809907622",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Amarelo",
+        "desenho": null,
+        "tamanho": "24x27",
+        "preco": 59.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 5,
+    "updatedAt": "2026-07-18T17:25:04.010Z",
+    "codigo": "ea25",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1f7b96706018478ec2ea26",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Azul com preto",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "Da linha artesanal da Casa do Oleiro, o Vaso esmaltado combina ceramica de qualidade com design feito a mao.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 12x25\n• Acabamentos: azul com preto\n• Estilo: esmaltado\n• Valor: R$ 39,90\n\nVersatil para uso em jardins, escritorios e espacos de convivencia.\n\nProduto com identidade propria, resultado do cuidado artesanal em cada etapa.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448149101-WhatsApp Image 2026-05-26 at 22.32.18 (1).jpeg",
+        "filename": "1780448149101-WhatsApp Image 2026-05-26 at 22.32.18 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448149245-WhatsApp Image 2026-05-26 at 22.32.18.jpeg",
+        "filename": "1780448149245-WhatsApp Image 2026-05-26 at 22.32.18.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448150312-WhatsApp Image 2026-05-26 at 22.32.18 (1).jpeg",
+            "filename": "1780448150312-WhatsApp Image 2026-05-26 at 22.32.18 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448150399-WhatsApp Image 2026-05-26 at 22.32.18.jpeg",
+            "filename": "1780448150399-WhatsApp Image 2026-05-26 at 22.32.18.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 25
+        },
+        "id": "azul-12x25",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "azul com preto",
+        "desenho": "liso",
+        "tamanho": "12x25",
+        "preco": 39.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 22,
+    "updatedAt": "2026-07-18T17:25:03.147Z",
+    "codigo": "ea26",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1f7bf7706018478ec2ea27",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Verde",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "O Vaso esmaltado e uma peca exclusiva em ceramica, moldada e pintada artesanalmente em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 32x32\n• Acabamentos: verde \n• Estilo: esmaltado\n• Valor: R$ 98,90\n\nCombina com ambientes modernos, rusticos e minimalistas.\n\nCada unidade e unica devido ao processo artesanal de producao.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784130502740-cropped-1784130501047.webp",
+        "filename": "1784130502740-cropped-1784130501047.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873890112-vaso-de-cermica-esmaltado-verde-com-marrom1.jpeg",
+        "filename": "1780873890112-vaso-de-cermica-esmaltado-verde-com-marrom1.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873890210-vaso-de-cermica-esmaltado-verde-com-marrom2.jpeg",
+        "filename": "1780873890210-vaso-de-cermica-esmaltado-verde-com-marrom2.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448246814-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg",
+            "filename": "1780448246814-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448246886-WhatsApp Image 2026-05-26 at 22.45.15.jpeg",
+            "filename": "1780448246886-WhatsApp Image 2026-05-26 at 22.45.15.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "Verde ",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780657911222-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg",
+            "filename": "1780657911222-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780657911379-WhatsApp Image 2026-05-26 at 22.45.15.jpeg",
+            "filename": "1780657911379-WhatsApp Image 2026-05-26 at 22.45.15.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "verde ",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658112734-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg",
+            "filename": "1780658112734-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658112864-WhatsApp Image 2026-05-26 at 22.45.15.jpeg",
+            "filename": "1780658112864-WhatsApp Image 2026-05-26 at 22.45.15.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 32,
+          "largura": 32
+        },
+        "id": "azul-32x32",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "verde ",
+        "desenho": "liso",
+        "tamanho": "32x32",
+        "preco": 98.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 3,
+    "updatedAt": "2026-07-18T17:25:04.146Z",
+    "codigo": "ea27",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1f7c75706018478ec2ea29",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Amarelo",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "O Vaso esmaltado e uma peca artesanal em ceramica, produzida a mao pela Casa do Oleiro em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 19x24\n• Acabamentos: Amarelo, Verde, Vermelho, Azul\n• Estilo: esmaltado\n• Valor: R$ 47,90\n\nPerfeito para decoracao de varandas, salas e areas externas.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121151890-cropped-1784121151169.webp",
+        "filename": "1784121151890-cropped-1784121151169.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121159565-cropped-1784121158472.webp",
+        "filename": "1784121159565-cropped-1784121158472.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "amarelo",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448372867-WhatsApp Image 2026-05-26 at 22.24.31.jpeg",
+            "filename": "1780448372867-WhatsApp Image 2026-05-26 at 22.24.31.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448372952-WhatsApp Image 2026-05-26 at 22.24.32.jpeg",
+            "filename": "1780448372952-WhatsApp Image 2026-05-26 at 22.24.32.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "Amarelo",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121166656-cropped-1784121165726.webp",
+            "filename": "1784121166656-cropped-1784121165726.webp"
+          }
+        ]
+      },
+      {
+        "cor": "Verde",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783810040625-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (30).png",
+            "filename": "1783810040625-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (30).png"
+          }
+        ]
+      },
+      {
+        "cor": "Vermelho",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783810047151-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (31).png",
+            "filename": "1783810047151-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (31).png"
+          }
+        ]
+      },
+      {
+        "cor": "Azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783810052994-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (29).png",
+            "filename": "1783810052994-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (29).png"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 19,
+          "largura": 24
+        },
+        "id": "amarelo-19x24",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Amarelo",
+        "desenho": "liso",
+        "tamanho": "19x24",
+        "preco": 47.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 19,
+          "largura": 24
+        },
+        "id": "new-1783809977010",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Verde",
+        "desenho": null,
+        "tamanho": "19x24",
+        "preco": 47.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 19,
+          "largura": 24
+        },
+        "id": "new-1783809992002",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Vermelho",
+        "desenho": null,
+        "tamanho": "19x24",
+        "preco": 47.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 19,
+          "largura": 24
+        },
+        "id": "new-1783810012329",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Azul",
+        "desenho": null,
+        "tamanho": "19x24",
+        "preco": 47.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 6,
+    "codigo": "ea29",
+    "novidade": false,
+    "personalizavel": false,
+    "updatedAt": "2026-07-18T17:25:03.079Z",
+    "destaque": false
+  },
+  {
+    "_id": "6a1f7ca4706018478ec2ea2a",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Verde com preto",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "Feito a mao em ceramica pela Casa do Oleiro, o Vaso esmaltado traz personalidade e charme para qualquer ambiente.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x24\n• Acabamentos: verde com preto, branco\n• Estilo: esmaltado\n• Valor: de R$ 44,90 a R$ 47,90\n\nOtimo para dar destaque a plantas medias e composicoes botanicas.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448418494-WhatsApp Image 2026-05-26 at 22.22.53.jpeg",
+        "filename": "1780448418494-WhatsApp Image 2026-05-26 at 22.22.53.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448418642-WhatsApp Image 2026-05-26 at 22.22.54.jpeg",
+        "filename": "1780448418642-WhatsApp Image 2026-05-26 at 22.22.54.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448928259-WhatsApp Image 2026-05-21 at 11.53.56.jpeg",
+        "filename": "1780448928259-WhatsApp Image 2026-05-21 at 11.53.56.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448928374-WhatsApp Image 2026-05-21 at 11.54.04.jpeg",
+        "filename": "1780448928374-WhatsApp Image 2026-05-21 at 11.54.04.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448928429-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg",
+        "filename": "1780448928429-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "verde",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448419694-WhatsApp Image 2026-05-26 at 22.22.53.jpeg",
+            "filename": "1780448419694-WhatsApp Image 2026-05-26 at 22.22.53.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448419773-WhatsApp Image 2026-05-26 at 22.22.54.jpeg",
+            "filename": "1780448419773-WhatsApp Image 2026-05-26 at 22.22.54.jpeg"
+          }
+        ]
+      },
+      {
+        "cor": "branco",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448961440-WhatsApp Image 2026-05-21 at 11.53.56.jpeg",
+            "filename": "1780448961440-WhatsApp Image 2026-05-21 at 11.53.56.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448961554-WhatsApp Image 2026-05-21 at 11.54.04.jpeg",
+            "filename": "1780448961554-WhatsApp Image 2026-05-21 at 11.54.04.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448961617-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg",
+            "filename": "1780448961617-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448997635-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg",
+            "filename": "1780448997635-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448997782-WhatsApp Image 2026-05-21 at 11.54.07.jpeg",
+            "filename": "1780448997782-WhatsApp Image 2026-05-21 at 11.54.07.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 24
+        },
+        "id": "verde-14x24",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "verde com preto",
+        "desenho": "liso",
+        "tamanho": "14x24",
+        "preco": 44.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 24
+        },
+        "id": "new-1780448936631",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "branco",
+        "desenho": null,
+        "tamanho": "14x24",
+        "preco": 47.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 24,
+    "updatedAt": "2026-07-18T17:25:03.044Z",
+    "codigo": "ea2a",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a1f7cc6706018478ec2ea2b",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Azul",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "Peca artesanal da Casa do Oleiro, o Vaso esmaltado e produzido em ceramica com acabamento cuidadoso.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 18x20\n• Acabamentos: azul\n• Estilo: esmaltado\n• Valor: R$ 38,90\n\nIdeal para compor ambientes internos e externos com elegancia.\n\nO acabamento manual garante exclusividade em cada peca produzida.",
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811431778-ChatGPT Image 18 de jun. de 2026, 22_17_17.png",
+        "filename": "1783811431778-ChatGPT Image 18 de jun. de 2026, 22_17_17.png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811438756-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (76).png",
+        "filename": "1783811438756-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (76).png"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811442529-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (77).png",
+        "filename": "1783811442529-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (77).png"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "azul",
+        "imagens": []
+      },
+      {
+        "cor": "natural",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783873653647-ChatGPT Image 12 de jul. de 2026, 13_27_12.png",
+            "filename": "1783873653647-ChatGPT Image 12 de jul. de 2026, 13_27_12.png"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 18,
+          "largura": 20
+        },
+        "id": "azul-18x20",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "azul",
+        "desenho": "liso",
+        "tamanho": "18x20",
+        "preco": 38.9
+      }
+    ],
+    "__v": 0,
+    "ordem": 18,
+    "updatedAt": "2026-07-18T17:25:03.081Z",
+    "codigo": "ea2b",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a22b6d60b71e5c125864062",
+    "ativo": true,
+    "titulo_geral": "Vaso esmaltado Branco com preto",
+    "categorias": [
+      "esmaltado",
+      "baixo"
+    ],
+    "descricao": "O Vaso esmaltado e um vaso decorativo artesanal feito em ceramica, ideal para quem busca pecas unicas.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x24\n• Acabamentos: branco com preto\n• Estilo: esmaltado, baixo\n• Valor: R$ 34,90\n\nIndicado para plantas ornamentais, suculentas e arranjos decorativos.\n\nProduto com identidade propria, resultado do cuidado artesanal em cada etapa.",
+    "ordem": 28,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872411832-vaso-de-cermica-esmaltado-branco-com-preto.webp",
+        "filename": "1780872411832-vaso-de-cermica-esmaltado-branco-com-preto.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872458834-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg",
+        "filename": "1780872458834-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872458935-WhatsApp Image 2026-05-21 at 11.54.06.jpeg",
+        "filename": "1780872458935-WhatsApp Image 2026-05-21 at 11.54.06.jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872458995-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg",
+        "filename": "1780872458995-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872459062-WhatsApp Image 2026-05-21 at 11.54.07.jpeg",
+        "filename": "1780872459062-WhatsApp Image 2026-05-21 at 11.54.07.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "branco com preto",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659924987-WhatsApp Image 2026-05-21 at 11.53.56.jpeg",
+            "filename": "1780659924987-WhatsApp Image 2026-05-21 at 11.53.56.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925130-WhatsApp Image 2026-05-21 at 11.54.04.jpeg",
+            "filename": "1780659925130-WhatsApp Image 2026-05-21 at 11.54.04.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925186-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg",
+            "filename": "1780659925186-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925245-WhatsApp Image 2026-05-21 at 11.54.06.jpeg",
+            "filename": "1780659925245-WhatsApp Image 2026-05-21 at 11.54.06.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925293-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg",
+            "filename": "1780659925293-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925388-WhatsApp Image 2026-05-21 at 11.54.07.jpeg",
+            "filename": "1780659925388-WhatsApp Image 2026-05-21 at 11.54.07.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 24
+        },
+        "id": "branco com preto-14x24",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "branco com preto",
+        "desenho": "listrado",
+        "tamanho": "14x24",
+        "preco": 34.9
+      }
+    ],
+    "__v": 0,
+    "updatedAt": "2026-07-18T17:25:03.180Z",
+    "codigo": "4062",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "destaque": false,
+    "_id": "6a22baae632b8f5240dd2a4c",
+    "ativo": true,
+    "titulo_geral": "Vaso orquídea",
+    "categorias": [
+      "terrario",
+      "baixo",
+      "esmaltado"
+    ],
+    "descricao": "Com producao artesanal em ceramica, o Vaso orquídea da Casa do Oleiro valoriza espacos com autenticidade.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 9x12\n• Acabamentos: preto com dourado, branco com preto, rose gold, azul, cinza\n• Estilo: terrario, baixo, esmaltado\n• Valor: R$ 24,90\n\nUma opcao sofisticada para paisagismo e decoracao residencial.\n\nCada unidade e unica devido ao processo artesanal de producao.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+    "ordem": 30,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872494086-vaso-de-cermica-esmaltado-orquidea-p.webp",
+        "filename": "1780872494086-vaso-de-cermica-esmaltado-orquidea-p.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124838576-cropped-1784124837910.webp",
+        "filename": "1784124838576-cropped-1784124837910.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124843430-cropped-1784124842959.webp",
+        "filename": "1784124843430-cropped-1784124842959.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124829010-cropped-1784124828579.webp",
+        "filename": "1784124829010-cropped-1784124828579.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "preto com dourado",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811562114-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (41).png",
+            "filename": "1783811562114-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (41).png"
+          }
+        ]
+      },
+      {
+        "cor": "branco com preto",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780660909391-WhatsApp Image 2026-05-21 at 11.53.54.jpeg",
+            "filename": "1780660909391-WhatsApp Image 2026-05-21 at 11.53.54.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811575813-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (37).png",
+            "filename": "1783811575813-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (37).png"
+          }
+        ]
+      },
+      {
+        "cor": "rose gold",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780660909986-WhatsApp Image 2026-05-26 at 22.53.12.jpeg",
+            "filename": "1780660909986-WhatsApp Image 2026-05-26 at 22.53.12.jpeg"
+          },
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811582276-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (42).png",
+            "filename": "1783811582276-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (42).png"
+          }
+        ]
+      },
+      {
+        "cor": "azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811606071-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (38).png",
+            "filename": "1783811606071-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (38).png"
+          }
+        ]
+      },
+      {
+        "cor": "cinza",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811644016-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (40).png",
+            "filename": "1783811644016-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (40).png"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 9,
+          "largura": 12
+        },
+        "id": "preto com dourado-9x12",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "preto com dourado",
+        "desenho": "liso",
+        "tamanho": "9x12",
+        "preco": 24.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 9,
+          "largura": 12
+        },
+        "id": "branco com preto-9x12",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "branco com preto",
+        "desenho": "liso",
+        "tamanho": "9x12",
+        "preco": 24.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 9,
+          "largura": 12
+        },
+        "id": "rose gold-9x12",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "rose gold",
+        "desenho": "liso",
+        "tamanho": "9x12",
+        "preco": 24.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 9,
+          "largura": 12
+        },
+        "id": "new-1783811592479",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "azul",
+        "desenho": null,
+        "tamanho": "9x12",
+        "preco": 24.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 9,
+          "largura": 12
+        },
+        "id": "new-1783811615486",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "cinza",
+        "desenho": null,
+        "tamanho": "9x12",
+        "preco": 24.9
+      }
+    ],
+    "__v": 0,
+    "updatedAt": "2026-07-18T17:25:02.212Z",
+    "codigo": "2a4c",
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a22bdec632b8f5240dd2a4d",
+    "ativo": true,
+    "titulo_geral": "Terrario",
+    "categorias": [
+      "esmaltado",
+      "terrario",
+      "baixo"
+    ],
+    "descricao": "Da linha artesanal da Casa do Oleiro, o Terrario combina ceramica de qualidade com design feito a mao.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 12x22\n• Acabamentos: rose gold\n• Estilo: esmaltado, terrario, baixo\n• Valor: R$ 32,90\n\nVersatil para uso em jardins, escritorios e espacos de convivencia.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.\n\nDica: terrarios combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+    "ordem": 29,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132851406-vaso-de-cermica-esmaltado-terrario-a12cm-l22cm.webp",
+        "filename": "1781132851406-vaso-de-cermica-esmaltado-terrario-a12cm-l22cm.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132851522-WhatsApp Image 2026-05-21 at 11.53.52.jpeg",
+        "filename": "1781132851522-WhatsApp Image 2026-05-21 at 11.53.52.jpeg"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "rose gold",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780661739793-WhatsApp Image 2026-05-21 at 11.53.52.jpeg",
+            "filename": "1780661739793-WhatsApp Image 2026-05-21 at 11.53.52.jpeg"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 22
+        },
+        "id": "rose gold-12x22",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "rose gold",
+        "desenho": "liso",
+        "tamanho": "12x22",
+        "preco": 32.9
+      }
+    ],
+    "__v": 0,
+    "updatedAt": "2026-07-18T17:25:03.047Z",
+    "codigo": "2a4d",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a52c958773a8d62baa30b17",
+    "ativo": true,
+    "titulo_geral": "Vaso Esmaltado Branco Mini",
+    "categorias": [
+      "esmaltado",
+      "baixo"
+    ],
+    "descricao": "O Vaso Esmaltado e uma peca exclusiva em ceramica, moldada e pintada artesanalmente em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x17\n• Acabamentos: branco, verde, cinza, preto com dourado\n• Estilo: esmaltado, baixo\n• Valor: R$ 27,90\n\nCombina com ambientes modernos, rusticos e minimalistas.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.",
+    "ordem": 35,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396386647-cropped-1784396389956.webp",
+        "filename": "1784396386647-cropped-1784396389956.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "branco",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396397562-cropped-1784396400893.webp",
+            "filename": "1784396397562-cropped-1784396400893.webp"
+          }
+        ]
+      },
+      {
+        "cor": "verde",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811060954-s1.1.png",
+            "filename": "1783811060954-s1.1.png"
+          }
+        ]
+      },
+      {
+        "cor": "cinza",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811066601-s1.2.png",
+            "filename": "1783811066601-s1.2.png"
+          }
+        ]
+      },
+      {
+        "cor": "preto",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396182923-cropped-1784396186552.webp",
+            "filename": "1784396182923-cropped-1784396186552.webp"
+          }
+        ]
+      },
+      {
+        "cor": "preto com dourado",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396250341-cropped-1784396253873.webp",
+            "filename": "1784396250341-cropped-1784396253873.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 17
+        },
+        "id": "branco-14x17",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "branco",
+        "desenho": "liso",
+        "tamanho": "14x17",
+        "preco": 27.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 17
+        },
+        "id": "verde-14x17",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "verde",
+        "desenho": "liso",
+        "tamanho": "14x17",
+        "preco": 27.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 17
+        },
+        "id": "cinza-14x17",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "cinza",
+        "desenho": "liso",
+        "tamanho": "14x17",
+        "preco": 27.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 17
+        },
+        "id": "copy-1784396145156",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "preto com dourado",
+        "desenho": "liso",
+        "tamanho": "14x17",
+        "preco": 27.9
+      }
+    ],
+    "__v": 0,
+    "updatedAt": "2026-07-18T17:39:59.221Z",
+    "codigo": "0b17",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a53a2ec568b5655c309ce45",
+    "ativo": true,
+    "titulo_geral": "Vaso Esmaltado",
+    "categorias": [
+      "esmaltado"
+    ],
+    "descricao": "O Vaso Esmaltado e uma peca artesanal em ceramica, produzida a mao pela Casa do Oleiro em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 20x26\n• Acabamentos: preto\n• Estilo: esmaltado\n• Valor: R$ 49,90\n\nPerfeito para decoracao de varandas, salas e areas externas.\n\nO acabamento manual garante exclusividade em cada peca produzida.",
+    "ordem": 16,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784130454565-cropped-1784130453213.webp",
+        "filename": "1784130454565-cropped-1784130453213.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784127018808-cropped-1784127018392.webp",
+        "filename": "1784127018808-cropped-1784127018392.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783866092114-3.png",
+        "filename": "1783866092114-3.png"
+      }
+    ],
+    "imagens_por_cor": [],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 20,
+          "largura": 26
+        },
+        "id": "preto-20x26",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "preto",
+        "desenho": "liso",
+        "tamanho": "20x26",
+        "preco": 49.9
+      }
+    ],
+    "__v": 0,
+    "updatedAt": "2026-07-18T17:25:03.242Z",
+    "codigo": "ce45",
+    "destaque": false,
+    "novidade": false,
+    "personalizavel": false
+  },
+  {
+    "_id": "6a5b9aaf142962b2d07aa63c",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Texturizado",
+    "categorias": [
+      "texturizado"
+    ],
+    "descricao": "Feito a mao em ceramica pela Casa do Oleiro, o Vasos de Cerâmica Texturizado traz personalidade e charme para qualquer ambiente.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 23x24\n• Acabamentos: Azul, Nude\n• Estilo: texturizado\n• Valor: R$ 59,90\n\nOtimo para dar destaque a plantas medias e composicoes botanicas.\n\nProduto com identidade propria, resultado do cuidado artesanal em cada etapa.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 7,
+    "codigo": "275535",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394954363-cropped-1784394956383.webp",
+        "filename": "1784394954363-cropped-1784394956383.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388189382-cropped-1784388191241.webp",
+        "filename": "1784388189382-cropped-1784388191241.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388207131-cropped-1784388209070.webp",
+        "filename": "1784388207131-cropped-1784388209070.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388216803-cropped-1784388218903.webp",
+        "filename": "1784388216803-cropped-1784388218903.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388226810-cropped-1784388228971.webp",
+        "filename": "1784388226810-cropped-1784388228971.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388237506-cropped-1784388239929.webp",
+        "filename": "1784388237506-cropped-1784388239929.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "Azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388355586-cropped-1784388357311.webp",
+            "filename": "1784388355586-cropped-1784388357311.webp"
+          }
+        ]
+      },
+      {
+        "cor": "Nude",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388366439-cropped-1784388368736.webp",
+            "filename": "1784388366439-cropped-1784388368736.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 23,
+          "largura": 24
+        },
+        "id": "new-1784388244888",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Azul",
+        "desenho": null,
+        "tamanho": "23x24",
+        "preco": 59.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 23,
+          "largura": 24
+        },
+        "id": "copy-1784388268887",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Nude",
+        "desenho": null,
+        "tamanho": "23x24",
+        "preco": 59.9
+      }
+    ],
+    "createdAt": "2026-07-18T15:24:31.740Z",
+    "updatedAt": "2026-07-18T17:25:04.031Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5b9ca435b7f59676d77a6e",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Esmaltado Texturizado Nude",
+    "categorias": [
+      "texturizado"
+    ],
+    "descricao": "Peca artesanal da Casa do Oleiro, o Vasos de Cerâmica Esmaltado Texturizado e produzido em ceramica com acabamento cuidadoso.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 16x21\n• Acabamentos: Nude\n• Estilo: texturizado\n• Valor: R$ 35,90\n\nIdeal para compor ambientes internos e externos com elegancia.\n\nCada unidade e unica devido ao processo artesanal de producao.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 14,
+    "codigo": "776554",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388574842-cropped-1784388577248.webp",
+        "filename": "1784388574842-cropped-1784388577248.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388583628-cropped-1784388586142.webp",
+        "filename": "1784388583628-cropped-1784388586142.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388610991-cropped-1784388612496.webp",
+        "filename": "1784388610991-cropped-1784388612496.webp"
+      }
+    ],
+    "imagens_por_cor": [],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 16,
+          "largura": 21
+        },
+        "id": "new-1784388542364",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Nude",
+        "desenho": null,
+        "tamanho": "16x21",
+        "preco": 35.9
+      }
+    ],
+    "createdAt": "2026-07-18T15:32:52.789Z",
+    "updatedAt": "2026-07-18T17:25:03.031Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5b9ef8affe02b738e5270f",
+    "ativo": true,
+    "titulo_geral": "Vaso de Cerâmica Esmaltado Texturizado",
+    "categorias": [
+      "texturizado"
+    ],
+    "descricao": "O Vaso de Cerâmica Esmaltado Texturizado e um vaso decorativo artesanal feito em ceramica, ideal para quem busca pecas unicas.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 12x25\n• Acabamentos: Cinza Claro\n• Estilo: texturizado\n• Valor: R$ 35,90\n\nIndicado para plantas ornamentais, suculentas e arranjos decorativos.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 13,
+    "codigo": "372210",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389288931-cropped-1784389291373.webp",
+        "filename": "1784389288931-cropped-1784389291373.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389298969-cropped-1784389301482.webp",
+        "filename": "1784389298969-cropped-1784389301482.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389306797-cropped-1784389309225.webp",
+        "filename": "1784389306797-cropped-1784389309225.webp"
+      }
+    ],
+    "imagens_por_cor": [],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 12,
+          "largura": 25
+        },
+        "id": "new-1784389345923",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": null,
+        "tamanho": "12x25",
+        "preco": 35.9
+      }
+    ],
+    "createdAt": "2026-07-18T15:42:48.498Z",
+    "updatedAt": "2026-07-18T17:25:03.169Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5b9fade8799e1bc60c97b2",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Esmaltado Texturizado",
+    "categorias": [
+      "texturizado"
+    ],
+    "descricao": "Com producao artesanal em ceramica, o Vasos de Cerâmica Esmaltado Texturizado da Casa do Oleiro valoriza espacos com autenticidade.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x18\n• Acabamentos: Cinza Claro\n• Estilo: texturizado\n• Valor: R$ 37,90\n\nUma opcao sofisticada para paisagismo e decoracao residencial.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 11,
+    "codigo": "553394",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389522501-cropped-1784389524773.webp",
+        "filename": "1784389522501-cropped-1784389524773.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389504181-cropped-1784389506040.webp",
+        "filename": "1784389504181-cropped-1784389506040.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389531053-cropped-1784389533485.webp",
+        "filename": "1784389531053-cropped-1784389533485.webp"
+      }
+    ],
+    "imagens_por_cor": [],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 18
+        },
+        "id": "new-1784389540267",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": null,
+        "tamanho": "14x18",
+        "preco": 37.9
+      }
+    ],
+    "createdAt": "2026-07-18T15:45:49.596Z",
+    "updatedAt": "2026-07-18T17:25:04.086Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5ba0a37264c2d579d40c92",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Esmaltado com Prato Nude",
+    "categorias": [
+      "com prato",
+      "texturizado"
+    ],
+    "descricao": "Da linha artesanal da Casa do Oleiro, o Vasos de Cerâmica Esmaltado com Prato  combina ceramica de qualidade com design feito a mao.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x18\n• Acabamentos: Nude, Cinza Claro\n• Estilo: com prato, texturizado\n• Valor: R$ 44,90\n\nVersatil para uso em jardins, escritorios e espacos de convivencia.\n\nO acabamento manual garante exclusividade em cada peca produzida.\n\nAcompanha prato de ceramica, facilitando o cultivo e protegendo superficies.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 10,
+    "codigo": "799584",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389660839-cropped-1784389663410.webp",
+        "filename": "1784389660839-cropped-1784389663410.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389669886-cropped-1784389672031.webp",
+        "filename": "1784389669886-cropped-1784389672031.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389679542-cropped-1784389681802.webp",
+        "filename": "1784389679542-cropped-1784389681802.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389695314-cropped-1784389697742.webp",
+        "filename": "1784389695314-cropped-1784389697742.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389733773-cropped-1784389736169.webp",
+        "filename": "1784389733773-cropped-1784389736169.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389705179-cropped-1784389707572.webp",
+        "filename": "1784389705179-cropped-1784389707572.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "Nude",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389741993-cropped-1784389744575.webp",
+            "filename": "1784389741993-cropped-1784389744575.webp"
+          }
+        ]
+      },
+      {
+        "cor": "Cinza Claro",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389749233-cropped-1784389751778.webp",
+            "filename": "1784389749233-cropped-1784389751778.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 18
+        },
+        "id": "new-1784389609760",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Nude",
+        "desenho": null,
+        "tamanho": "14x18",
+        "preco": 44.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 18
+        },
+        "id": "copy-1784389646615",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": null,
+        "tamanho": "14x18",
+        "preco": 44.9
+      }
+    ],
+    "createdAt": "2026-07-18T15:49:55.800Z",
+    "updatedAt": "2026-07-18T17:25:04.124Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5ba1df8018512e3f8a62c3",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Texturizado Esmaltado Nude",
+    "categorias": [
+      "texturizado"
+    ],
+    "descricao": "O Vasos de Cerâmica Texturizado Esmaltado e uma peca exclusiva em ceramica, moldada e pintada artesanalmente em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 18x21\n• Acabamentos: Nude, Cinza Claro\n• Estilo: texturizado\n• Valor: R$ 39,90\n\nCombina com ambientes modernos, rusticos e minimalistas.\n\nProduto com identidade propria, resultado do cuidado artesanal em cada etapa.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 8,
+    "codigo": "115667",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394978684-cropped-1784394981205.webp",
+        "filename": "1784394978684-cropped-1784394981205.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390009266-cropped-1784390011400.webp",
+        "filename": "1784390009266-cropped-1784390011400.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390018275-cropped-1784390020331.webp",
+        "filename": "1784390018275-cropped-1784390020331.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390028138-cropped-1784390029959.webp",
+        "filename": "1784390028138-cropped-1784390029959.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390037596-cropped-1784390039422.webp",
+        "filename": "1784390037596-cropped-1784390039422.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390048769-cropped-1784390050717.webp",
+        "filename": "1784390048769-cropped-1784390050717.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "Nude",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390060535-cropped-1784390062427.webp",
+            "filename": "1784390060535-cropped-1784390062427.webp"
+          }
+        ]
+      },
+      {
+        "cor": "Cinza Claro",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390071263-cropped-1784390073096.webp",
+            "filename": "1784390071263-cropped-1784390073096.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 18,
+          "largura": 21
+        },
+        "id": "new-1784389926211",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Nude",
+        "desenho": null,
+        "tamanho": "18x21",
+        "preco": 39.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 18,
+          "largura": 21
+        },
+        "id": "copy-1784389943491",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": null,
+        "tamanho": "18x21",
+        "preco": 39.9
+      }
+    ],
+    "createdAt": "2026-07-18T15:55:11.895Z",
+    "updatedAt": "2026-07-18T17:25:03.162Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5ba25a4b2dbd54bbd7cee1",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Esmaltado com Prato",
+    "categorias": [
+      "texturizado",
+      "com prato"
+    ],
+    "descricao": "O Vasos de Cerâmica Esmaltado com Prato e uma peca artesanal em ceramica, produzida a mao pela Casa do Oleiro em Curitiba.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x18\n• Acabamentos: Azul\n• Estilo: texturizado, com prato\n• Valor: R$ 44,90\n\nPerfeito para decoracao de varandas, salas e areas externas.\n\nCada unidade e unica devido ao processo artesanal de producao.\n\nAcompanha prato de ceramica, facilitando o cultivo e protegendo superficies.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 9,
+    "codigo": "237718",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394916307-cropped-1784394918808.webp",
+        "filename": "1784394916307-cropped-1784394918808.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390222505-cropped-1784390224958.webp",
+        "filename": "1784390222505-cropped-1784390224958.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390229672-cropped-1784390232396.webp",
+        "filename": "1784390229672-cropped-1784390232396.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "Azul",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390201654-cropped-1784390203788.webp",
+            "filename": "1784390201654-cropped-1784390203788.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 18
+        },
+        "id": "new-1784390151202",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Azul",
+        "desenho": null,
+        "tamanho": "14x18",
+        "preco": 44.9
+      }
+    ],
+    "createdAt": "2026-07-18T15:57:14.041Z",
+    "updatedAt": "2026-07-18T17:25:03.129Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5ba3e693ad5bf505987abb",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Esmaltado",
+    "categorias": [
+      "esmaltado",
+      "texturizado"
+    ],
+    "descricao": "Feito a mao em ceramica pela Casa do Oleiro, o Vasos de Cerâmica Esmaltado traz personalidade e charme para qualquer ambiente.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 16x21\n• Acabamentos: Nude\n• Estilo: esmaltado, texturizado\n• Valor: R$ 39,90\n\nOtimo para dar destaque a plantas medias e composicoes botanicas.\n\nPecas feitas a mao com atencao aos detalhes, garantindo qualidade e durabilidade.\n\nA textura esmaltada proporciona toque suave e brilho delicado, realcando o visual da peca.",
+    "ordem": 12,
+    "codigo": "633934",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395004963-cropped-1784395007667.webp",
+        "filename": "1784395004963-cropped-1784395007667.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390571514-cropped-1784390574008.webp",
+        "filename": "1784390571514-cropped-1784390574008.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390578451-cropped-1784390580935.webp",
+        "filename": "1784390578451-cropped-1784390580935.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "Nude",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390594074-cropped-1784390596497.webp",
+            "filename": "1784390594074-cropped-1784390596497.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 16,
+          "largura": 21
+        },
+        "id": "new-1784390539298",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Nude",
+        "desenho": null,
+        "tamanho": "16x21",
+        "preco": 39.9
+      }
+    ],
+    "createdAt": "2026-07-18T16:03:50.154Z",
+    "updatedAt": "2026-07-18T17:25:04.010Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5bb3b9a5732fd68544d520",
+    "ativo": true,
+    "titulo_geral": "Vasos de Cerâmica Texturizado Esmaltado",
+    "categorias": [],
+    "descricao": "Peca artesanal da Casa do Oleiro, o Vasos de Cerâmica Texturizado Esmaltado e produzido em ceramica com acabamento cuidadoso.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 14x17\n• Acabamentos: Nude, Cinza Claro\n• Valor: R$ 34,90\n\nIdeal para compor ambientes internos e externos com elegancia.\n\nPor ser artesanal, cada peca pode apresentar pequenas variacoes que tornam cada produto unico.",
+    "ordem": 15,
+    "codigo": "685648",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394626891-cropped-1784394629080.webp",
+        "filename": "1784394626891-cropped-1784394629080.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394634444-cropped-1784394636645.webp",
+        "filename": "1784394634444-cropped-1784394636645.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394643411-cropped-1784394645523.webp",
+        "filename": "1784394643411-cropped-1784394645523.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394651724-cropped-1784394653811.webp",
+        "filename": "1784394651724-cropped-1784394653811.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394659472-cropped-1784394661438.webp",
+        "filename": "1784394659472-cropped-1784394661438.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394674530-cropped-1784394676852.webp",
+        "filename": "1784394674530-cropped-1784394676852.webp"
+      }
+    ],
+    "imagens_por_cor": [
+      {
+        "cor": "Nude",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394605898-cropped-1784394608104.webp",
+            "filename": "1784394605898-cropped-1784394608104.webp"
+          }
+        ]
+      },
+      {
+        "cor": "Cinza Claro",
+        "imagens": [
+          {
+            "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394617181-cropped-1784394619192.webp",
+            "filename": "1784394617181-cropped-1784394619192.webp"
+          }
+        ]
+      }
+    ],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 17
+        },
+        "id": "new-1784394540894",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Nude",
+        "desenho": null,
+        "tamanho": "14x17",
+        "preco": 34.9
+      },
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 14,
+          "largura": 17
+        },
+        "id": "copy-1784394564669",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": null,
+        "tamanho": "14x17",
+        "preco": 34.9
+      }
+    ],
+    "createdAt": "2026-07-18T17:11:21.895Z",
+    "updatedAt": "2026-07-18T17:25:02.115Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a5bb6d8fcba544917676f2e",
+    "ativo": true,
+    "titulo_geral": "Vaso tombado",
+    "categorias": [
+      "tombado"
+    ],
+    "descricao": "O Vaso tombado e um vaso decorativo artesanal feito em ceramica, ideal para quem busca pecas unicas.\n\nDetalhes:\n• Material: Ceramica artesanal\n• Medidas disponiveis: 22x25\n• Acabamentos: Cinza Claro\n• Estilo: tombado\n• Valor: R$ 47,90\n\nIndicado para plantas ornamentais, suculentas e arranjos decorativos.\n\nO acabamento manual garante exclusividade em cada peca produzida.\n\nO design tombado cria um efeito visual diferenciado, ideal para composicoes criativas em jardins e varandas.",
+    "ordem": 2,
+    "codigo": "484608",
+    "novidade": true,
+    "personalizavel": false,
+    "destaque": false,
+    "imagem_geral": [
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395582410-cropped-1784395586052.webp",
+        "filename": "1784395582410-cropped-1784395586052.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395382228-cropped-1784395385929.webp",
+        "filename": "1784395382228-cropped-1784395385929.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395373501-cropped-1784395377042.webp",
+        "filename": "1784395373501-cropped-1784395377042.webp"
+      },
+      {
+        "url": "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395405196-cropped-1784395408896.webp",
+        "filename": "1784395405196-cropped-1784395408896.webp"
+      }
+    ],
+    "imagens_por_cor": [],
+    "variantes": [
+      {
+        "imagem": {
+          "url": null,
+          "filename": null
+        },
+        "dimensoes": {
+          "altura": 22,
+          "largura": 25
+        },
+        "id": "new-1784395447712",
+        "titulo": null,
+        "imagens": [],
+        "acabamento": "Cinza Claro",
+        "desenho": null,
+        "tamanho": "22x25",
+        "preco": 47.9
+      }
+    ],
+    "createdAt": "2026-07-18T17:24:40.889Z",
+    "updatedAt": "2026-07-18T17:26:23.204Z",
+    "__v": 0
+  }
+]

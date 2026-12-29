@@ -1,0 +1,2037 @@
+{
+  "categorias": [
+    {
+      "id": "esmaltados",
+      "nome": "Esmaltados",
+      "descricao": "Brilho e cor em vasos para sala, varanda e jardim.",
+      "principal": "6a1f7b1d706018478ec2ea24"
+    },
+    {
+      "id": "texturizados",
+      "nome": "Texturizados",
+      "descricao": "Superfícies com relevo e pintura salpicada em tons claros e azul.",
+      "principal": "6a5b9aaf142962b2d07aa63c"
+    },
+    {
+      "id": "terrarios",
+      "nome": "Terrários",
+      "descricao": "Peças baixas e largas para suculentas e composições.",
+      "principal": "6a1c79192e67ef8cbf9ad476"
+    },
+    {
+      "id": "granito",
+      "nome": "Granito",
+      "descricao": "Acabamento que lembra a pedra, em formatos orgânicos.",
+      "principal": "6a1f7707706018478ec2ea1f"
+    },
+    {
+      "id": "com-prato",
+      "nome": "Com prato",
+      "descricao": "Vasos que já vêm com o prato.",
+      "principal": "6a5ba25a4b2dbd54bbd7cee1"
+    },
+    {
+      "id": "tombados",
+      "nome": "Tombados",
+      "descricao": "Vasos deitados, para plantas que caem sobre o jardim.",
+      "principal": "6a5bb6d8fcba544917676f2e"
+    },
+    {
+      "id": "altos",
+      "nome": "Altos e fontes",
+      "descricao": "Peças grandes para entradas, halls e jardins.",
+      "principal": "6a1f77b6706018478ec2ea20"
+    },
+    {
+      "id": "orquideas",
+      "nome": "Orquídeas",
+      "descricao": "Vasos furados, próprios para orquídeas.",
+      "principal": "6a22baae632b8f5240dd2a4c"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "6a1c77dc2e67ef8cbf9ad474",
+      "codigo": "d474",
+      "categoria": "tombados",
+      "nome": "Vaso tombado",
+      "link": "vaso-tombado-6a1c77dc2e67ef8cbf9ad474",
+      "descricao": "Perfeito para decoração de varandas, salas e áreas externas. Cada unidade é única devido ao processo artesanal de produção. O design tombado cria um efeito visual diferenciado, ideal para composições criativas em jardins e varandas.",
+      "etiquetas": [
+        "tombado",
+        "esmaltado"
+      ],
+      "ordem": 1,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1786810328496-cropped-1786810338432.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1786810333386-cropped-1786810343461.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1786810340843-cropped-1786810350600.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Verde com marrom",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1786810328496-cropped-1786810338432.webp",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1786810333386-cropped-1786810343461.webp",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1786810340843-cropped-1786810350600.webp"
+          ]
+        },
+        {
+          "nome": "Amadeirado",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1786485686267-tombado.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "new-1780657583378",
+          "acabamento": "Verde com marrom",
+          "desenho": null,
+          "altura": 24,
+          "largura": 30,
+          "preco": 54.9
+        },
+        {
+          "id": "new-1780657949193",
+          "acabamento": "Amadeirado",
+          "desenho": null,
+          "altura": 24,
+          "largura": 30,
+          "preco": 54.9
+        }
+      ]
+    },
+    {
+      "id": "6a5bb6d8fcba544917676f2e",
+      "codigo": "484608",
+      "categoria": "tombados",
+      "nome": "Vaso tombado cinza claro",
+      "link": "vaso-tombado-6a5bb6d8fcba544917676f2e",
+      "descricao": "Indicado para plantas ornamentais, suculentas e arranjos decorativos. O acabamento manual garante exclusividade em cada peça produzida. O design tombado cria um efeito visual diferenciado, ideal para composições criativas em jardins e varandas.",
+      "etiquetas": [
+        "tombado"
+      ],
+      "ordem": 2,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395582410-cropped-1784395586052.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395382228-cropped-1784395385929.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395373501-cropped-1784395377042.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395405196-cropped-1784395408896.webp"
+      ],
+      "cores": [],
+      "variantes": [
+        {
+          "id": "new-1784395447712",
+          "acabamento": "Cinza claro",
+          "desenho": null,
+          "altura": 22,
+          "largura": 25,
+          "preco": 47.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7bf7706018478ec2ea27",
+      "codigo": "ea27",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado verde",
+      "link": "vaso-esmaltado-6a1f7bf7706018478ec2ea27",
+      "descricao": "Combina com ambientes modernos, rústicos e minimalistas. Cada unidade é única devido ao processo artesanal de produção.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 3,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784130502740-cropped-1784130501047.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873890112-vaso-de-cermica-esmaltado-verde-com-marrom1.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873890210-vaso-de-cermica-esmaltado-verde-com-marrom2.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Verde",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448246814-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448246886-WhatsApp Image 2026-05-26 at 22.45.15.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780657911222-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780657911379-WhatsApp Image 2026-05-26 at 22.45.15.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658112734-WhatsApp Image 2026-05-26 at 22.45.15 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658112864-WhatsApp Image 2026-05-26 at 22.45.15.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "azul-32x32",
+          "acabamento": "Verde",
+          "desenho": "liso",
+          "altura": 32,
+          "largura": 32,
+          "preco": 98.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7a75706018478ec2ea21",
+      "codigo": "ea21",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado bege com marrom",
+      "link": "vaso-esmaltado-6a1f7a75706018478ec2ea21",
+      "descricao": "Perfeito para decoração de varandas, salas e áreas externas. Produto com identidade própria, resultado do cuidado artesanal em cada etapa.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 4,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872359251-WhatsApp Image 2026-05-26 at 22.39.47.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872359127-WhatsApp Image 2026-05-26 at 22.39.47 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872345604-2conjunto-vasos-de-cermica-esmaltado-bege-com-marrom.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Bege com marrom",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447861496-WhatsApp Image 2026-05-26 at 22.39.47 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447861599-WhatsApp Image 2026-05-26 at 22.39.47.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "bege-30x34",
+          "acabamento": "Bege com marrom",
+          "desenho": "liso",
+          "altura": 30,
+          "largura": 34,
+          "preco": 98.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7b54706018478ec2ea25",
+      "codigo": "ea25",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado 24x27",
+      "link": "vaso-esmaltado-6a1f7b54706018478ec2ea25",
+      "descricao": "Uma opção sofisticada para paisagismo e decoração residencial. O acabamento manual garante exclusividade em cada peça produzida.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 5,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143152368-cropped-1784143153840.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143163663-cropped-1784143164906.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143170798-cropped-1784143172108.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143190749-cropped-1784143191038.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Verde",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143268949-cropped-1784143270364.webp"
+          ]
+        },
+        {
+          "nome": "Amarelo",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143284751-cropped-1784143285988.webp"
+          ]
+        },
+        {
+          "nome": "Natural",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143148393-ChatGPT Image 12 de jul. de 2026, 13_58_09.png"
+          ]
+        },
+        {
+          "nome": "Vermelho com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784143242196-cropped-1784143243551.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "vermelho-24x27",
+          "acabamento": "Vermelho com preto",
+          "desenho": "liso",
+          "altura": 24,
+          "largura": 27,
+          "preco": 59.9
+        },
+        {
+          "id": "new-1783809875519",
+          "acabamento": "Verde",
+          "desenho": null,
+          "altura": 24,
+          "largura": 27,
+          "preco": 59.9
+        },
+        {
+          "id": "new-1783809907622",
+          "acabamento": "Amarelo",
+          "desenho": null,
+          "altura": 24,
+          "largura": 27,
+          "preco": 59.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7c75706018478ec2ea29",
+      "codigo": "ea29",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado 19x24",
+      "link": "vaso-esmaltado-6a1f7c75706018478ec2ea29",
+      "descricao": "Perfeito para decoração de varandas, salas e áreas externas. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 6,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121151890-cropped-1784121151169.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121159565-cropped-1784121158472.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Amarelo",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448372867-WhatsApp Image 2026-05-26 at 22.24.31.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448372952-WhatsApp Image 2026-05-26 at 22.24.32.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121166656-cropped-1784121165726.webp"
+          ]
+        },
+        {
+          "nome": "Verde",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783810040625-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (30).png"
+          ]
+        },
+        {
+          "nome": "Vermelho",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783810047151-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (31).png"
+          ]
+        },
+        {
+          "nome": "Azul",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783810052994-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (29).png"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "amarelo-19x24",
+          "acabamento": "Amarelo",
+          "desenho": "liso",
+          "altura": 19,
+          "largura": 24,
+          "preco": 47.9
+        },
+        {
+          "id": "new-1783809977010",
+          "acabamento": "Verde",
+          "desenho": null,
+          "altura": 19,
+          "largura": 24,
+          "preco": 47.9
+        },
+        {
+          "id": "new-1783809992002",
+          "acabamento": "Vermelho",
+          "desenho": null,
+          "altura": 19,
+          "largura": 24,
+          "preco": 47.9
+        },
+        {
+          "id": "new-1783810012329",
+          "acabamento": "Azul",
+          "desenho": null,
+          "altura": 19,
+          "largura": 24,
+          "preco": 47.9
+        }
+      ]
+    },
+    {
+      "id": "6a5b9aaf142962b2d07aa63c",
+      "codigo": "275535",
+      "categoria": "texturizados",
+      "nome": "Vaso texturizado 23x24",
+      "link": "vasos-de-ceramica-texturizado-6a5b9aaf142962b2d07aa63c",
+      "descricao": "Ótimo para dar destaque a plantas médias e composições botânicas. Produto com identidade própria, resultado do cuidado artesanal em cada etapa. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "texturizado"
+      ],
+      "ordem": 7,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394954363-cropped-1784394956383.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388189382-cropped-1784388191241.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388207131-cropped-1784388209070.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388216803-cropped-1784388218903.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388226810-cropped-1784388228971.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388237506-cropped-1784388239929.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Azul",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388355586-cropped-1784388357311.webp"
+          ]
+        },
+        {
+          "nome": "Nude",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388366439-cropped-1784388368736.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "new-1784388244888",
+          "acabamento": "Azul",
+          "desenho": null,
+          "altura": 23,
+          "largura": 24,
+          "preco": 59.9
+        },
+        {
+          "id": "copy-1784388268887",
+          "acabamento": "Nude",
+          "desenho": null,
+          "altura": 23,
+          "largura": 24,
+          "preco": 59.9
+        }
+      ]
+    },
+    {
+      "id": "6a5ba1df8018512e3f8a62c3",
+      "codigo": "115667",
+      "categoria": "texturizados",
+      "nome": "Vaso texturizado 18x21",
+      "link": "vasos-de-ceramica-texturizado-esmaltado-6a5ba1df8018512e3f8a62c3",
+      "descricao": "Combina com ambientes modernos, rústicos e minimalistas. Produto com identidade própria, resultado do cuidado artesanal em cada etapa. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "texturizado"
+      ],
+      "ordem": 8,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394978684-cropped-1784394981205.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390009266-cropped-1784390011400.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390018275-cropped-1784390020331.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390028138-cropped-1784390029959.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390037596-cropped-1784390039422.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390048769-cropped-1784390050717.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Nude",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390060535-cropped-1784390062427.webp"
+          ]
+        },
+        {
+          "nome": "Cinza claro",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390071263-cropped-1784390073096.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "new-1784389926211",
+          "acabamento": "Nude",
+          "desenho": null,
+          "altura": 18,
+          "largura": 21,
+          "preco": 39.9
+        },
+        {
+          "id": "copy-1784389943491",
+          "acabamento": "Cinza claro",
+          "desenho": null,
+          "altura": 18,
+          "largura": 21,
+          "preco": 39.9
+        }
+      ]
+    },
+    {
+      "id": "6a5ba25a4b2dbd54bbd7cee1",
+      "codigo": "237718",
+      "categoria": "com-prato",
+      "nome": "Vaso texturizado com prato azul",
+      "link": "vasos-de-ceramica-esmaltado-com-prato-6a5ba25a4b2dbd54bbd7cee1",
+      "descricao": "Perfeito para decoração de varandas, salas e áreas externas. Cada unidade é única devido ao processo artesanal de produção. Acompanha prato de cerâmica, facilitando o cultivo e protegendo superfícies. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "texturizado",
+        "com prato"
+      ],
+      "ordem": 9,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394916307-cropped-1784394918808.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390222505-cropped-1784390224958.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390229672-cropped-1784390232396.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Azul",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390201654-cropped-1784390203788.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "new-1784390151202",
+          "acabamento": "Azul",
+          "desenho": null,
+          "altura": 14,
+          "largura": 18,
+          "preco": 44.9
+        }
+      ]
+    },
+    {
+      "id": "6a5ba0a37264c2d579d40c92",
+      "codigo": "799584",
+      "categoria": "com-prato",
+      "nome": "Vaso texturizado com prato",
+      "link": "vasos-de-ceramica-esmaltado-com-prato-6a5ba0a37264c2d579d40c92",
+      "descricao": "Versátil para uso em jardins, escritórios e espaços de convivência. O acabamento manual garante exclusividade em cada peça produzida. Acompanha prato de cerâmica, facilitando o cultivo e protegendo superfícies. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "com prato",
+        "texturizado"
+      ],
+      "ordem": 10,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389660839-cropped-1784389663410.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389669886-cropped-1784389672031.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389679542-cropped-1784389681802.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389695314-cropped-1784389697742.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389733773-cropped-1784389736169.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389705179-cropped-1784389707572.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Nude",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389741993-cropped-1784389744575.webp"
+          ]
+        },
+        {
+          "nome": "Cinza claro",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389749233-cropped-1784389751778.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "new-1784389609760",
+          "acabamento": "Nude",
+          "desenho": null,
+          "altura": 14,
+          "largura": 18,
+          "preco": 44.9
+        },
+        {
+          "id": "copy-1784389646615",
+          "acabamento": "Cinza claro",
+          "desenho": null,
+          "altura": 14,
+          "largura": 18,
+          "preco": 44.9
+        }
+      ]
+    },
+    {
+      "id": "6a5b9fade8799e1bc60c97b2",
+      "codigo": "553394",
+      "categoria": "texturizados",
+      "nome": "Vaso texturizado cinza claro 14x18",
+      "link": "vasos-de-ceramica-esmaltado-texturizado-6a5b9fade8799e1bc60c97b2",
+      "descricao": "Uma opção sofisticada para paisagismo e decoração residencial. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "texturizado"
+      ],
+      "ordem": 11,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389522501-cropped-1784389524773.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389504181-cropped-1784389506040.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389531053-cropped-1784389533485.webp"
+      ],
+      "cores": [],
+      "variantes": [
+        {
+          "id": "new-1784389540267",
+          "acabamento": "Cinza claro",
+          "desenho": null,
+          "altura": 14,
+          "largura": 18,
+          "preco": 37.9
+        }
+      ]
+    },
+    {
+      "id": "6a5ba3e693ad5bf505987abb",
+      "codigo": "633934",
+      "categoria": "texturizados",
+      "nome": "Vaso texturizado esmaltado nude 16x21",
+      "link": "vasos-de-ceramica-esmaltado-6a5ba3e693ad5bf505987abb",
+      "descricao": "Ótimo para dar destaque a plantas médias e composições botânicas. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "esmaltado",
+        "texturizado"
+      ],
+      "ordem": 12,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395004963-cropped-1784395007667.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390571514-cropped-1784390574008.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390578451-cropped-1784390580935.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Nude",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784390594074-cropped-1784390596497.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "new-1784390539298",
+          "acabamento": "Nude",
+          "desenho": null,
+          "altura": 16,
+          "largura": 21,
+          "preco": 39.9
+        }
+      ]
+    },
+    {
+      "id": "6a5b9ef8affe02b738e5270f",
+      "codigo": "372210",
+      "categoria": "texturizados",
+      "nome": "Vaso texturizado cinza claro 12x25",
+      "link": "vaso-de-ceramica-esmaltado-texturizado-6a5b9ef8affe02b738e5270f",
+      "descricao": "Indicado para plantas ornamentais, suculentas e arranjos decorativos. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "texturizado"
+      ],
+      "ordem": 13,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389288931-cropped-1784389291373.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389298969-cropped-1784389301482.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784389306797-cropped-1784389309225.webp"
+      ],
+      "cores": [],
+      "variantes": [
+        {
+          "id": "new-1784389345923",
+          "acabamento": "Cinza claro",
+          "desenho": null,
+          "altura": 12,
+          "largura": 25,
+          "preco": 35.9
+        }
+      ]
+    },
+    {
+      "id": "6a5b9ca435b7f59676d77a6e",
+      "codigo": "776554",
+      "categoria": "texturizados",
+      "nome": "Vaso texturizado nude 16x21",
+      "link": "vasos-de-ceramica-esmaltado-texturizado-6a5b9ca435b7f59676d77a6e",
+      "descricao": "Ideal para compor ambientes internos e externos com elegância. Cada unidade é única devido ao processo artesanal de produção. A textura esmaltada proporciona toque suave e brilho delicado, realçando o visual da peça.",
+      "etiquetas": [
+        "texturizado"
+      ],
+      "ordem": 14,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388574842-cropped-1784388577248.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388583628-cropped-1784388586142.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784388610991-cropped-1784388612496.webp"
+      ],
+      "cores": [],
+      "variantes": [
+        {
+          "id": "new-1784388542364",
+          "acabamento": "Nude",
+          "desenho": null,
+          "altura": 16,
+          "largura": 21,
+          "preco": 35.9
+        }
+      ]
+    },
+    {
+      "id": "6a5bb3b9a5732fd68544d520",
+      "codigo": "685648",
+      "categoria": "texturizados",
+      "nome": "Vaso texturizado 14x17",
+      "link": "vasos-de-ceramica-texturizado-esmaltado-6a5bb3b9a5732fd68544d520",
+      "descricao": "Ideal para compor ambientes internos e externos com elegância. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único.",
+      "etiquetas": [],
+      "ordem": 15,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": true,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394626891-cropped-1784394629080.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394634444-cropped-1784394636645.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394643411-cropped-1784394645523.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394651724-cropped-1784394653811.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394659472-cropped-1784394661438.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394674530-cropped-1784394676852.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Nude",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394605898-cropped-1784394608104.webp"
+          ]
+        },
+        {
+          "nome": "Cinza claro",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784394617181-cropped-1784394619192.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "new-1784394540894",
+          "acabamento": "Nude",
+          "desenho": null,
+          "altura": 14,
+          "largura": 17,
+          "preco": 34.9
+        },
+        {
+          "id": "copy-1784394564669",
+          "acabamento": "Cinza claro",
+          "desenho": null,
+          "altura": 14,
+          "largura": 17,
+          "preco": 34.9
+        }
+      ]
+    },
+    {
+      "id": "6a53a2ec568b5655c309ce45",
+      "codigo": "ce45",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado preto",
+      "link": "vaso-esmaltado-6a53a2ec568b5655c309ce45",
+      "descricao": "Perfeito para decoração de varandas, salas e áreas externas. O acabamento manual garante exclusividade em cada peça produzida.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 16,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784130454565-cropped-1784130453213.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784127018808-cropped-1784127018392.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783866092114-3.png"
+      ],
+      "cores": [],
+      "variantes": [
+        {
+          "id": "preto-20x26",
+          "acabamento": "Preto",
+          "desenho": "liso",
+          "altura": 20,
+          "largura": 26,
+          "preco": 49.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7b1d706018478ec2ea24",
+      "codigo": "ea24",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado vermelho com preto",
+      "link": "vaso-esmaltado-6a1f7b1d706018478ec2ea24",
+      "descricao": "Indicado para plantas ornamentais, suculentas e arranjos decorativos. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 17,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783861994746-ChatGPT Image 18 de jun. de 2026, 22_22_41.png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783862010145-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (36).png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783862010278-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (35).png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783862010335-D_NQ_NP_2X_916314-MLB113055904859_062026-F-vaso-esmaltado-em-cermica-18x27-cm-vermelho-com-preto.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Vermelho com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448029545-WhatsApp Image 2026-05-26 at 22.33.59 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448029617-WhatsApp Image 2026-05-26 at 22.33.59.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "vermelho-18x27",
+          "acabamento": "Vermelho com preto",
+          "desenho": "liso",
+          "altura": 18,
+          "largura": 27,
+          "preco": 47.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7cc6706018478ec2ea2b",
+      "codigo": "ea2b",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado azul",
+      "link": "vaso-esmaltado-6a1f7cc6706018478ec2ea2b",
+      "descricao": "Ideal para compor ambientes internos e externos com elegância. O acabamento manual garante exclusividade em cada peça produzida.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 18,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811431778-ChatGPT Image 18 de jun. de 2026, 22_17_17.png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811438756-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (76).png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811442529-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (77).png"
+      ],
+      "cores": [
+        {
+          "nome": "Azul",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811431778-ChatGPT Image 18 de jun. de 2026, 22_17_17.png",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811438756-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (76).png",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811442529-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (77).png"
+          ]
+        },
+        {
+          "nome": "Natural",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783873653647-ChatGPT Image 12 de jul. de 2026, 13_27_12.png"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "azul-18x20",
+          "acabamento": "Azul",
+          "desenho": "liso",
+          "altura": 18,
+          "largura": 20,
+          "preco": 38.9
+        }
+      ]
+    },
+    {
+      "id": "6a1c79192e67ef8cbf9ad476",
+      "codigo": "d476",
+      "categoria": "terrarios",
+      "nome": "Terrário vermelho com preto",
+      "link": "terrario-6a1c79192e67ef8cbf9ad476",
+      "descricao": "Ideal para compor ambientes internos e externos com elegância. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+      "etiquetas": [
+        "terrário",
+        "baixo",
+        "esmaltado"
+      ],
+      "ordem": 19,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811288169-ChatGPT Image 18 de jun. de 2026, 21_53_36.png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811306003-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (56).png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811311743-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (57).png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811374842-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (58).png"
+      ],
+      "cores": [
+        {
+          "nome": "Vermelho com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250904932-WhatsApp Image 2026-05-26 at 22.35.08.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250905107-WhatsApp Image 2026-05-26 at 22.35.09.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "vermelho-9x19",
+          "acabamento": "Vermelho com preto",
+          "desenho": "liso",
+          "altura": 9,
+          "largura": 19,
+          "preco": 32.9
+        },
+        {
+          "id": "new-1780658480567",
+          "acabamento": "Vermelho com preto",
+          "desenho": null,
+          "altura": 12,
+          "largura": 23,
+          "preco": 41.9
+        }
+      ]
+    },
+    {
+      "id": "6a1c79812e67ef8cbf9ad477",
+      "codigo": "d477",
+      "categoria": "terrarios",
+      "nome": "Terrário marrom com verde",
+      "link": "terrario-6a1c79812e67ef8cbf9ad477",
+      "descricao": "Indicado para plantas ornamentais, suculentas e arranjos decorativos. O acabamento manual garante exclusividade em cada peça produzida. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+      "etiquetas": [
+        "terrário",
+        "baixo"
+      ],
+      "ordem": 20,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251008103-WhatsApp Image 2026-05-26 at 22.20.54 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251009188-WhatsApp Image 2026-05-26 at 22.20.54.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Marrom com verde",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251009513-WhatsApp Image 2026-05-26 at 22.20.54 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780251009683-WhatsApp Image 2026-05-26 at 22.20.54.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "verde-12x22",
+          "acabamento": "Marrom com verde",
+          "desenho": "liso",
+          "altura": 12,
+          "largura": 22,
+          "preco": 39.9
+        }
+      ]
+    },
+    {
+      "id": "6a1c78a52e67ef8cbf9ad475",
+      "codigo": "d475",
+      "categoria": "terrarios",
+      "nome": "Terrário bege com marrom",
+      "link": "terrario-6a1c78a52e67ef8cbf9ad475",
+      "descricao": "Ótimo para dar destaque a plantas médias e composições botânicas. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+      "etiquetas": [
+        "terrário",
+        "baixo",
+        "esmaltado"
+      ],
+      "ordem": 21,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250786881-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250787839-WhatsApp Image 2026-05-26 at 22.39.05.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788013-WhatsApp Image 2026-05-26 at 22.39.06.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Bege com marrom",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788200-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788377-WhatsApp Image 2026-05-26 at 22.39.05.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780250788551-WhatsApp Image 2026-05-26 at 22.39.06.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658773008-WhatsApp Image 2026-05-26 at 22.39.05 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658773152-WhatsApp Image 2026-05-26 at 22.39.05.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658773208-WhatsApp Image 2026-05-26 at 22.39.06.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "bege-12x24",
+          "acabamento": "Bege com marrom",
+          "desenho": "liso",
+          "altura": 12,
+          "largura": 24,
+          "preco": 39.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7b96706018478ec2ea26",
+      "codigo": "ea26",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado azul com preto",
+      "link": "vaso-esmaltado-6a1f7b96706018478ec2ea26",
+      "descricao": "Versátil para uso em jardins, escritórios e espaços de convivência. Produto com identidade própria, resultado do cuidado artesanal em cada etapa.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 22,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448149101-WhatsApp Image 2026-05-26 at 22.32.18 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448149245-WhatsApp Image 2026-05-26 at 22.32.18.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Azul com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448150312-WhatsApp Image 2026-05-26 at 22.32.18 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448150399-WhatsApp Image 2026-05-26 at 22.32.18.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "azul-12x25",
+          "acabamento": "Azul com preto",
+          "desenho": "liso",
+          "altura": 12,
+          "largura": 25,
+          "preco": 39.9
+        }
+      ]
+    },
+    {
+      "id": "6a1d7cd0c34683c29ca79cd9",
+      "codigo": "9cd9",
+      "categoria": "terrarios",
+      "nome": "Terrário azul com preto",
+      "link": "terrario-6a1d7cd0c34683c29ca79cd9",
+      "descricao": "Ótimo para dar destaque a plantas médias e composições botânicas. O acabamento manual garante exclusividade em cada peça produzida. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+      "etiquetas": [
+        "baixo",
+        "terrário",
+        "esmaltado"
+      ],
+      "ordem": 23,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121292006-cropped-1784121290245.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121335203-cropped-1784121333490.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Azul com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317392199-WhatsApp Image 2026-05-26 at 22.22.19.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317392278-WhatsApp Image 2026-05-26 at 22.22.20.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "azul-12x22",
+          "acabamento": "Azul com preto",
+          "desenho": "liso",
+          "altura": 12,
+          "largura": 22,
+          "preco": 39.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7ca4706018478ec2ea2a",
+      "codigo": "ea2a",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado verde com preto",
+      "link": "vaso-esmaltado-6a1f7ca4706018478ec2ea2a",
+      "descricao": "Ótimo para dar destaque a plantas médias e composições botânicas. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 24,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448418494-WhatsApp Image 2026-05-26 at 22.22.53.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448418642-WhatsApp Image 2026-05-26 at 22.22.54.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448928259-WhatsApp Image 2026-05-21 at 11.53.56.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448928374-WhatsApp Image 2026-05-21 at 11.54.04.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448928429-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Verde com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448419694-WhatsApp Image 2026-05-26 at 22.22.53.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448419773-WhatsApp Image 2026-05-26 at 22.22.54.jpeg"
+          ]
+        },
+        {
+          "nome": "Branco",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448961440-WhatsApp Image 2026-05-21 at 11.53.56.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448961554-WhatsApp Image 2026-05-21 at 11.54.04.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448961617-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448997635-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780448997782-WhatsApp Image 2026-05-21 at 11.54.07.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "verde-14x24",
+          "acabamento": "Verde com preto",
+          "desenho": "liso",
+          "altura": 14,
+          "largura": 24,
+          "preco": 44.9
+        },
+        {
+          "id": "new-1780448936631",
+          "acabamento": "Branco",
+          "desenho": null,
+          "altura": 14,
+          "largura": 24,
+          "preco": 47.9
+        }
+      ]
+    },
+    {
+      "id": "6a1d7dab3c2695fcbd24ca91",
+      "codigo": "ca91",
+      "categoria": "terrarios",
+      "nome": "Terrário amarelo com preto",
+      "link": "terrario-6a1d7dab3c2695fcbd24ca91",
+      "descricao": "Ideal para compor ambientes internos e externos com elegância. Produto com identidade própria, resultado do cuidado artesanal em cada etapa. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+      "etiquetas": [
+        "baixo",
+        "terrário",
+        "esmaltado"
+      ],
+      "ordem": 25,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132798332-D_NQ_NP_2X_757168-MLA113054292159_062026-F-vaso-de-granito-terrario-para-plantas-e-jardim-24x16-cm.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132802573-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132802691-WhatsApp Image 2026-05-26 at 22.21.41.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Amarelo com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317610649-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780317610733-WhatsApp Image 2026-05-26 at 22.21.41.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658399383-WhatsApp Image 2026-05-26 at 22.21.41 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658399561-WhatsApp Image 2026-05-26 at 22.21.41.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "amarelo-11x19",
+          "acabamento": "Amarelo com preto",
+          "desenho": "liso",
+          "altura": 11,
+          "largura": 19,
+          "preco": 32.9
+        },
+        {
+          "id": "new-1780658370056",
+          "acabamento": "Amarelo com preto",
+          "desenho": null,
+          "altura": 17,
+          "largura": 24,
+          "preco": 41.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7ad9706018478ec2ea23",
+      "codigo": "ea23",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado vermelho com preto mini",
+      "link": "vaso-esmaltado-6a1f7ad9706018478ec2ea23",
+      "descricao": "Ideal para compor ambientes internos e externos com elegância. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 26,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781126837864-Adobe-Express-file.png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781126864333-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781126864408-WhatsApp Image 2026-05-26 at 22.35.30.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Vermelho com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447961232-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447961324-WhatsApp Image 2026-05-26 at 22.35.30.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658700075-WhatsApp Image 2026-05-26 at 22.35.30 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780658700227-WhatsApp Image 2026-05-26 at 22.35.30.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "vermelho-14x14",
+          "acabamento": "Vermelho com preto",
+          "desenho": "liso",
+          "altura": 14,
+          "largura": 14,
+          "preco": 32.9
+        },
+        {
+          "id": "new-1780658672031",
+          "acabamento": "Vermelho com preto",
+          "desenho": null,
+          "altura": 18,
+          "largura": 18,
+          "preco": 41.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7aae706018478ec2ea22",
+      "codigo": "ea22",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado bege com marrom mini",
+      "link": "vaso-esmaltado-6a1f7aae706018478ec2ea22",
+      "descricao": "Ótimo para dar destaque a plantas médias e composições botânicas. Cada unidade é única devido ao processo artesanal de produção.",
+      "etiquetas": [
+        "esmaltado"
+      ],
+      "ordem": 27,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784391143758-cropped-1784391147314.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873197195-vaso-de-cermica-esmaltado-bege-com-marrom2.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780873197245-vaso-de-cermica-esmaltado-bege-com-marrom3.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Bege com marrom",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447918370-WhatsApp Image 2026-05-26 at 22.38.23 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447918450-WhatsApp Image 2026-05-26 at 22.38.23.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "bege-14x16",
+          "acabamento": "Bege com marrom",
+          "desenho": "liso",
+          "altura": 14,
+          "largura": 16,
+          "preco": 32.9
+        }
+      ]
+    },
+    {
+      "id": "6a22b6d60b71e5c125864062",
+      "codigo": "4062",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado branco com preto",
+      "link": "vaso-esmaltado-6a22b6d60b71e5c125864062",
+      "descricao": "Indicado para plantas ornamentais, suculentas e arranjos decorativos. Produto com identidade própria, resultado do cuidado artesanal em cada etapa.",
+      "etiquetas": [
+        "esmaltado",
+        "baixo"
+      ],
+      "ordem": 28,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872411832-vaso-de-cermica-esmaltado-branco-com-preto.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872458834-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872458935-WhatsApp Image 2026-05-21 at 11.54.06.jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872458995-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872459062-WhatsApp Image 2026-05-21 at 11.54.07.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Branco com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659924987-WhatsApp Image 2026-05-21 at 11.53.56.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925130-WhatsApp Image 2026-05-21 at 11.54.04.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925186-WhatsApp Image 2026-05-21 at 11.54.06 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925245-WhatsApp Image 2026-05-21 at 11.54.06.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925293-WhatsApp Image 2026-05-21 at 11.54.07 (1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780659925388-WhatsApp Image 2026-05-21 at 11.54.07.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "branco com preto-14x24",
+          "acabamento": "Branco com preto",
+          "desenho": "listrado",
+          "altura": 14,
+          "largura": 24,
+          "preco": 34.9
+        }
+      ]
+    },
+    {
+      "id": "6a22bdec632b8f5240dd2a4d",
+      "codigo": "2a4d",
+      "categoria": "terrarios",
+      "nome": "Terrário rose gold",
+      "link": "terrario-6a22bdec632b8f5240dd2a4d",
+      "descricao": "Versátil para uso em jardins, escritórios e espaços de convivência. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+      "etiquetas": [
+        "esmaltado",
+        "terrário",
+        "baixo"
+      ],
+      "ordem": 29,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132851406-vaso-de-cermica-esmaltado-terrario-a12cm-l22cm.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1781132851522-WhatsApp Image 2026-05-21 at 11.53.52.jpeg"
+      ],
+      "cores": [
+        {
+          "nome": "Rose gold",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780661739793-WhatsApp Image 2026-05-21 at 11.53.52.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "rose gold-12x22",
+          "acabamento": "Rose gold",
+          "desenho": "liso",
+          "altura": 12,
+          "largura": 22,
+          "preco": 32.9
+        }
+      ]
+    },
+    {
+      "id": "6a22baae632b8f5240dd2a4c",
+      "codigo": "2a4c",
+      "categoria": "orquideas",
+      "nome": "Vaso orquídea",
+      "link": "vaso-orquidea-6a22baae632b8f5240dd2a4c",
+      "descricao": "Uma opção sofisticada para paisagismo e decoração residencial. Cada unidade é única devido ao processo artesanal de produção. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores.",
+      "etiquetas": [
+        "terrário",
+        "baixo",
+        "esmaltado"
+      ],
+      "ordem": 30,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780872494086-vaso-de-cermica-esmaltado-orquidea-p.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124838576-cropped-1784124837910.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124843430-cropped-1784124842959.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784124829010-cropped-1784124828579.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Preto com dourado",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811562114-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (41).png"
+          ]
+        },
+        {
+          "nome": "Branco com preto",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780660909391-WhatsApp Image 2026-05-21 at 11.53.54.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811575813-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (37).png"
+          ]
+        },
+        {
+          "nome": "Rose gold",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780660909986-WhatsApp Image 2026-05-26 at 22.53.12.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811582276-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (42).png"
+          ]
+        },
+        {
+          "nome": "Azul",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811606071-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (38).png"
+          ]
+        },
+        {
+          "nome": "Cinza",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811644016-Sem tÃ­tulo - 10 de junho de 2026 Ã s 18.37.58 (40).png"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "branco com preto-9x12",
+          "acabamento": "Branco com preto",
+          "desenho": "liso",
+          "altura": 9,
+          "largura": 12,
+          "preco": 24.9
+        },
+        {
+          "id": "preto com dourado-9x12",
+          "acabamento": "Preto com dourado",
+          "desenho": "liso",
+          "altura": 9,
+          "largura": 12,
+          "preco": 24.9
+        },
+        {
+          "id": "rose gold-9x12",
+          "acabamento": "Rose gold",
+          "desenho": "liso",
+          "altura": 9,
+          "largura": 12,
+          "preco": 24.9
+        },
+        {
+          "id": "new-1783811592479",
+          "acabamento": "Azul",
+          "desenho": null,
+          "altura": 9,
+          "largura": 12,
+          "preco": 24.9
+        },
+        {
+          "id": "new-1783811615486",
+          "acabamento": "Cinza",
+          "desenho": null,
+          "altura": 9,
+          "largura": 12,
+          "preco": 24.9
+        }
+      ]
+    },
+    {
+      "id": "6a1c8824e32559cb2ffd4edb",
+      "codigo": "4edb",
+      "categoria": "granito",
+      "nome": "Vaso abstrato riscado",
+      "link": "vaso-abstrato-riscado-6a1c8824e32559cb2ffd4edb",
+      "descricao": "Uma opção sofisticada para paisagismo e decoração residencial. Produto com identidade própria, resultado do cuidado artesanal em cada etapa. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores. O acabamento em granito confere um aspecto sofisticado e contemporâneo à peça.",
+      "etiquetas": [
+        "baixo",
+        "terrário",
+        "abstrato",
+        "granito"
+      ],
+      "ordem": 31,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121381604-cropped-1784121380806.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121387506-cropped-1784121386745.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121392415-cropped-1784121391679.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Granito",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121399499-cropped-1784121398688.webp",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121405673-cropped-1784121404931.webp",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121410443-cropped-1784121409830.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "granito-13x34",
+          "acabamento": "Granito",
+          "desenho": "riscado",
+          "altura": 13,
+          "largura": 18,
+          "preco": 34.9
+        },
+        {
+          "id": "granito-15x43",
+          "acabamento": "Granito",
+          "desenho": "riscado",
+          "altura": 16,
+          "largura": 23,
+          "preco": 47.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7707706018478ec2ea1f",
+      "codigo": "ea1f",
+      "categoria": "granito",
+      "nome": "Vaso Lóris",
+      "link": "vaso-loris-6a1f7707706018478ec2ea1f",
+      "descricao": "Versátil para uso em jardins, escritórios e espaços de convivência. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único. O acabamento em granito confere um aspecto sofisticado e contemporâneo à peça.",
+      "etiquetas": [
+        "baixo",
+        "granito",
+        "abstrato"
+      ],
+      "ordem": 32,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121434986-cropped-1784121434210.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121439909-cropped-1784121439158.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121444236-cropped-1784121443584.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121448673-cropped-1784121448069.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Cinza escuro",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446980911-2.1.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446981007-2.2.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121463593-cropped-1784121462957.webp",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121468509-cropped-1784121467917.webp"
+          ]
+        },
+        {
+          "nome": "Cinza claro",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446982645-3.1.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446982739-3.2.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121454345-cropped-1784121453518.webp",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121458217-cropped-1784121457621.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "branco-12x16",
+          "acabamento": "Cinza escuro",
+          "desenho": "granito",
+          "altura": 12,
+          "largura": 16,
+          "preco": 27.9
+        },
+        {
+          "id": "preto-12x16",
+          "acabamento": "Cinza claro",
+          "desenho": "granito",
+          "altura": 12,
+          "largura": 16,
+          "preco": 27.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f75b1706018478ec2ea1d",
+      "codigo": "ea1d",
+      "categoria": "granito",
+      "nome": "Vaso de granito cuia com terrário",
+      "link": "vaso-de-granito-cuia-com-terrario-6a1f75b1706018478ec2ea1d",
+      "descricao": "Indicado para plantas ornamentais, suculentas e arranjos decorativos. Cada unidade é única devido ao processo artesanal de produção. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores. Acompanha prato de cerâmica, facilitando o cultivo e protegendo superfícies. O acabamento em granito confere um aspecto sofisticado e contemporâneo à peça.",
+      "etiquetas": [
+        "baixo",
+        "terrário",
+        "com prato",
+        "granito"
+      ],
+      "ordem": 33,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121492794-cropped-1784121492101.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121497511-cropped-1784121496870.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121508227-cropped-1784121507418.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Cinza claro",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446641115-1.1.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446641200-1.2.jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446641243-1.3.jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "granito-24x16",
+          "acabamento": "Cinza claro",
+          "desenho": "granito",
+          "altura": 8,
+          "largura": 14,
+          "preco": 37.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f7676706018478ec2ea1e",
+      "codigo": "ea1e",
+      "categoria": "granito",
+      "nome": "Vaso de granito cuia terrário duplo",
+      "link": "vaso-de-granito-cuia-terrario-duplo-6a1f7676706018478ec2ea1e",
+      "descricao": "Uma opção sofisticada para paisagismo e decoração residencial. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade. Dica: terrários combinam com suculentas, cactos e musgos para criar mini-jardins encantadores. Acompanha prato de cerâmica, facilitando o cultivo e protegendo superfícies. O acabamento em granito confere um aspecto sofisticado e contemporâneo à peça.",
+      "etiquetas": [
+        "baixo",
+        "granito",
+        "abstrato",
+        "terrário",
+        "com prato"
+      ],
+      "ordem": 34,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121524206-cropped-1784121523427.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121528352-cropped-1784121527881.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784121532107-cropped-1784121531389.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Cinza claro",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446837898-1.1(1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446837995-1.2(1).jpeg",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780446838039-1.3(1).jpeg"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "granito-7x28",
+          "acabamento": "Cinza claro",
+          "desenho": "granito",
+          "altura": 7,
+          "largura": 28,
+          "preco": 37.9
+        },
+        {
+          "id": "granito-8x14",
+          "acabamento": "Cinza claro",
+          "desenho": "granito",
+          "altura": 8,
+          "largura": 14,
+          "preco": 26.9
+        }
+      ]
+    },
+    {
+      "id": "6a52c958773a8d62baa30b17",
+      "codigo": "0b17",
+      "categoria": "esmaltados",
+      "nome": "Vaso esmaltado mini",
+      "link": "vaso-esmaltado-6a52c958773a8d62baa30b17",
+      "descricao": "Combina com ambientes modernos, rústicos e minimalistas. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único.",
+      "etiquetas": [
+        "esmaltado",
+        "baixo"
+      ],
+      "ordem": 35,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396386647-cropped-1784396389956.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Branco",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396397562-cropped-1784396400893.webp"
+          ]
+        },
+        {
+          "nome": "Verde",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811060954-s1.1.png"
+          ]
+        },
+        {
+          "nome": "Cinza",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783811066601-s1.2.png"
+          ]
+        },
+        {
+          "nome": "Preto com dourado",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396182923-cropped-1784396186552.webp",
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784396250341-cropped-1784396253873.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "branco-14x17",
+          "acabamento": "Branco",
+          "desenho": "liso",
+          "altura": 14,
+          "largura": 17,
+          "preco": 27.9
+        },
+        {
+          "id": "verde-14x17",
+          "acabamento": "Verde",
+          "desenho": "liso",
+          "altura": 14,
+          "largura": 17,
+          "preco": 27.9
+        },
+        {
+          "id": "cinza-14x17",
+          "acabamento": "Cinza",
+          "desenho": "liso",
+          "altura": 14,
+          "largura": 17,
+          "preco": 27.9
+        },
+        {
+          "id": "copy-1784396145156",
+          "acabamento": "Preto com dourado",
+          "desenho": "liso",
+          "altura": 14,
+          "largura": 17,
+          "preco": 27.9
+        }
+      ]
+    },
+    {
+      "id": "6a1d708371099a707e1c4156",
+      "codigo": "4156",
+      "categoria": "com-prato",
+      "nome": "Vaso de parede babado com prato",
+      "link": "vasos-parede-babado-com-prato-6a1d708371099a707e1c4156",
+      "descricao": "Perfeito para decoração de varandas, salas e áreas externas. Por ser artesanal, cada peça pode apresentar pequenas variações que tornam cada produto único. Acompanha prato de cerâmica, facilitando o cultivo e protegendo superfícies.",
+      "etiquetas": [
+        "baixo",
+        "com prato"
+      ],
+      "ordem": 36,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "/images/img_edit/img1/parede_babado_com_prato2.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395215477-cropped-1784395219245.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Azul",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783874992662-babado_prato2.png"
+          ]
+        },
+        {
+          "nome": "Natural",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783874860845-ChatGPT Image 12 de jul. de 2026, 13_47_39.png"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "azul-15x20",
+          "acabamento": "Azul",
+          "desenho": "liso",
+          "altura": 15,
+          "largura": 20,
+          "preco": 29.9
+        }
+      ]
+    },
+    {
+      "id": "6a1d673fafdd46111545c55b",
+      "codigo": "c55b",
+      "categoria": "texturizados",
+      "nome": "Vaso reto barril escovado",
+      "link": "vasos-reto-barril-escovado-6a1d673fafdd46111545c55b",
+      "descricao": "Combina com ambientes modernos, rústicos e minimalistas. Peças feitas à mão com atenção aos detalhes, garantindo qualidade e durabilidade.",
+      "etiquetas": [],
+      "ordem": 37,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "/images/img_edit/img7/reto_barril_escovado2.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784395050496-cropped-1784395054378.webp",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1784120306437-cropped-1784120305686.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Natural",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780311869462-instagram3.jpeg"
+          ]
+        },
+        {
+          "nome": "Verniz",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780311922627-instagram1.webp"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "vernis-28x28",
+          "acabamento": "Verniz",
+          "desenho": "escovado",
+          "altura": 28,
+          "largura": 28,
+          "preco": 44.9
+        }
+      ]
+    },
+    {
+      "id": "6a1f77b6706018478ec2ea20",
+      "codigo": "ea20",
+      "categoria": "altos",
+      "nome": "Vaso charuto alto",
+      "link": "vasos-charuto-alto-6a1f77b6706018478ec2ea20",
+      "descricao": "Combina com ambientes modernos, rústicos e minimalistas. O acabamento manual garante exclusividade em cada peça produzida. Seu formato alto proporciona presença marcante em corredores, entradas e cantos de destaque.",
+      "etiquetas": [
+        "alto"
+      ],
+      "ordem": 38,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783874659257-ChatGPT Image 12 de jul. de 2026, 13_44_11.png",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447157719-charuto_alto.webp"
+      ],
+      "cores": [
+        {
+          "nome": "Esmaltado",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780447158079-charuto_alto.webp"
+          ]
+        },
+        {
+          "nome": "Natural",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783874659257-ChatGPT Image 12 de jul. de 2026, 13_44_11.png"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "natural-50x15",
+          "acabamento": "Natural",
+          "desenho": "liso",
+          "altura": 50,
+          "largura": 15,
+          "preco": 150
+        },
+        {
+          "id": "esmaltado-50x15",
+          "acabamento": "Esmaltado",
+          "desenho": "liso",
+          "altura": 50,
+          "largura": 15,
+          "preco": 250
+        }
+      ]
+    },
+    {
+      "id": "6a1cbe19ccc3a74141dc182d",
+      "codigo": "182d",
+      "categoria": "altos",
+      "nome": "Fonte de jardim",
+      "link": "fonte-6a1cbe19ccc3a74141dc182d",
+      "descricao": "Versátil para uso em jardins, escritórios e espaços de convivência. Cada unidade é única devido ao processo artesanal de produção. Seu formato alto proporciona presença marcante em corredores, entradas e cantos de destaque.",
+      "etiquetas": [
+        "alto"
+      ],
+      "ordem": 39,
+      "atualizado": "2026-12-28",
+      "ativo": true,
+      "destaque": false,
+      "novidade": false,
+      "personalizavel": false,
+      "fotos": [
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268566039-1000197240.jpg",
+        "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268566276-1000197237.jpg"
+      ],
+      "cores": [
+        {
+          "nome": "Granito",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268567467-1000197237.jpg"
+          ]
+        },
+        {
+          "nome": "Verniz",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1780268568480-1000197240.jpg"
+          ]
+        },
+        {
+          "nome": "Natural",
+          "fotos": [
+            "https://oleiroo-bucket-cloud.s3.us-east-2.amazonaws.com/1783967669746-Design sem nome.png"
+          ]
+        }
+      ],
+      "variantes": [
+        {
+          "id": "vernis-110x46",
+          "acabamento": "Verniz",
+          "desenho": "liso",
+          "altura": 110,
+          "largura": 46,
+          "preco": 350
+        },
+        {
+          "id": "granito-110x46",
+          "acabamento": "Granito",
+          "desenho": "liso",
+          "altura": 110,
+          "largura": 46,
+          "preco": 400
+        }
+      ]
+    }
+  ]
+}

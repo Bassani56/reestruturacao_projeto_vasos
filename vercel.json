@@ -1,0 +1,116 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/produto/:link",
+      "destination": "/produtos/:link",
+      "permanent": true
+    },
+    {
+      "source": "/carrinho",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/produtos/vaso-tombado-verde-com-marrom-6a1c77dc2e67ef8cbf9ad474",
+      "destination": "/produtos/vaso-tombado-6a1c77dc2e67ef8cbf9ad474",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/terrario-bege-com-marrom-6a1c78a52e67ef8cbf9ad475",
+      "destination": "/produtos/terrario-6a1c78a52e67ef8cbf9ad475",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/terrario-vermelho-com-preto-6a1c79192e67ef8cbf9ad476",
+      "destination": "/produtos/terrario-6a1c79192e67ef8cbf9ad476",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/terrario-azul-com-preto-6a1d7cd0c34683c29ca79cd9",
+      "destination": "/produtos/terrario-6a1d7cd0c34683c29ca79cd9",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/terrario-amarelo-com-preto-6a1d7dab3c2695fcbd24ca91",
+      "destination": "/produtos/terrario-6a1d7dab3c2695fcbd24ca91",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-bege-com-marrom-6a1f7a75706018478ec2ea21",
+      "destination": "/produtos/vaso-esmaltado-6a1f7a75706018478ec2ea21",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-bege-com-marrom-mini-6a1f7aae706018478ec2ea22",
+      "destination": "/produtos/vaso-esmaltado-6a1f7aae706018478ec2ea22",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-vermelho-com-preto-mini-6a1f7ad9706018478ec2ea23",
+      "destination": "/produtos/vaso-esmaltado-6a1f7ad9706018478ec2ea23",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-vermelho-com-preto-6a1f7b1d706018478ec2ea24",
+      "destination": "/produtos/vaso-esmaltado-6a1f7b1d706018478ec2ea24",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-vermelho-com-preto-24x27-6a1f7b54706018478ec2ea25",
+      "destination": "/produtos/vaso-esmaltado-6a1f7b54706018478ec2ea25",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-azul-com-preto-6a1f7b96706018478ec2ea26",
+      "destination": "/produtos/vaso-esmaltado-6a1f7b96706018478ec2ea26",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-verde-6a1f7bf7706018478ec2ea27",
+      "destination": "/produtos/vaso-esmaltado-6a1f7bf7706018478ec2ea27",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-amarelo-6a1f7c75706018478ec2ea29",
+      "destination": "/produtos/vaso-esmaltado-6a1f7c75706018478ec2ea29",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-verde-com-preto-6a1f7ca4706018478ec2ea2a",
+      "destination": "/produtos/vaso-esmaltado-6a1f7ca4706018478ec2ea2a",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-azul-6a1f7cc6706018478ec2ea2b",
+      "destination": "/produtos/vaso-esmaltado-6a1f7cc6706018478ec2ea2b",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-branco-com-preto-6a22b6d60b71e5c125864062",
+      "destination": "/produtos/vaso-esmaltado-6a22b6d60b71e5c125864062",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vaso-esmaltado-branco-mini-6a52c958773a8d62baa30b17",
+      "destination": "/produtos/vaso-esmaltado-6a52c958773a8d62baa30b17",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vasos-de-ceramica-esmaltado-texturizado-nude-6a5b9ca435b7f59676d77a6e",
+      "destination": "/produtos/vasos-de-ceramica-esmaltado-texturizado-6a5b9ca435b7f59676d77a6e",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vasos-de-ceramica-esmaltado-com-prato-nude-6a5ba0a37264c2d579d40c92",
+      "destination": "/produtos/vasos-de-ceramica-esmaltado-com-prato-6a5ba0a37264c2d579d40c92",
+      "permanent": true
+    },
+    {
+      "source": "/produtos/vasos-de-ceramica-texturizado-esmaltado-nude-6a5ba1df8018512e3f8a62c3",
+      "destination": "/produtos/vasos-de-ceramica-texturizado-esmaltado-6a5ba1df8018512e3f8a62c3",
+      "permanent": true
+    }
+  ]
+}

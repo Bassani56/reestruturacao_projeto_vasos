@@ -1,0 +1,31 @@
+# Dependências (voltam com "npm install")
+node_modules/
+
+# Arquivos gerados pelo "npm run build"
+dist/
+dist-ssr/
+
+# Senhas e chaves: nunca enviar para o GitHub
+.env
+.env.*
+!.env.example
+*.local
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
+
+# Cache
+.eslintcache
+*.tsbuildinfo
+
+# Editor e sistema
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~

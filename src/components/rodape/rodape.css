@@ -1,0 +1,135 @@
+/* A faixa caramelo repete a borda da bacia do carrossel */
+.rodape {
+  padding: clamp(2.5rem, 5vw, 4rem) max(var(--margem), (100% - 92rem) / 2 + var(--margem)) 1.5rem;
+  background: var(--manganes);
+  border-top: 0.75rem solid var(--caramelo);
+  color: #fff;
+}
+
+.rodape__topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.rodape__logo {
+  --altura-logo: 7rem;
+}
+
+/* Deixa a logo branca sem precisar de outro arquivo */
+.rodape__logo img {
+  filter: brightness(0) invert(1);
+}
+
+.rodape__redes {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.rodape__redes a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.rodape__redes svg {
+  width: 1.75rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+}
+
+.rodape__redes .cheio {
+  fill: currentColor;
+  stroke: none;
+}
+
+.rodape__colunas {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.3fr) minmax(0, 0.8fr);
+  gap: 2.5rem clamp(2rem, 5vw, 5rem);
+  margin: 2.5rem 0 3rem;
+}
+
+.rodape__contatos {
+  font-style: normal;
+}
+
+.rodape__contatos p {
+  margin: 0 0 1rem;
+  color: #cdc3bd;
+}
+
+.rodape__contatos a {
+  display: block;
+  width: fit-content;
+  color: #fff;
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+
+.rodape h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.rodape ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rodape__vasos ul {
+  columns: 2;
+  column-gap: 1.5rem;
+}
+
+.rodape li {
+  break-inside: avoid;
+}
+
+.rodape li a {
+  display: inline-block;
+  padding: 0.35rem 0;
+}
+
+.rodape__colunas a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.rodape__redes a:hover {
+  color: var(--caramelo-claro);
+}
+
+.rodape__direitos {
+  margin: 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgb(255 255 255 / 0.3);
+  color: #cdc3bd;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 820px) {
+  .rodape__colunas {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .rodape__contatos {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .rodape__logo {
+    --altura-logo: 5.5rem;
+  }
+
+  .rodape__colunas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

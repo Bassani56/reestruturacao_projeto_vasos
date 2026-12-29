@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="SOC17qVHnEwNnksfLzjUNXVixbCBlJVmrmuXQg3AeTU" />
+
+    <!-- Google Analytics. O page_view é enviado por src/seo/analytics.js -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MK603Y24EM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+      gtag('config', 'G-MK603Y24EM', { send_page_view: false })
+    </script>
+
+    <!-- No build, o prerender.js troca este bloco pelo SEO de cada página (src/seo/paginas.js) -->
+    <!--seo-->
+    <title>Vasos de Cerâmica em Curitiba | Atacado e Varejo | Casa do Oleiro</title>
+    <!--/seo-->
+
+    <meta name="author" content="Casa do Oleiro" />
+    <meta name="geo.region" content="BR" />
+    <meta name="geo.placename" content="Brasil" />
+    <meta name="theme-color" content="#E4EBE7" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="preload" as="image" href="/fundo.webp" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Young+Serif&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

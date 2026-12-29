@@ -1,0 +1,140 @@
+.categorias {
+  padding-top: clamp(1rem, 3vw, 2.5rem);
+}
+
+.categorias__cabecalho {
+  max-width: 92rem;
+  margin: 0 auto;
+  padding: 0 var(--margem) clamp(1.75rem, 4vw, 3rem);
+  font-size: 1.125rem;
+}
+
+.categorias__cabecalho p {
+  margin: 0.75rem 0 0;
+}
+
+.categorias__titulo {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  line-height: 1.1;
+}
+
+/* "dense" faz os cartões seguintes completarem a linha:
+   o painel aberto fica sempre logo abaixo da linha clicada */
+.categorias__grade {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-flow: row dense;
+  gap: 1px;
+  background: var(--manganes);
+  border-block: 1px solid var(--manganes);
+}
+
+.categoria {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 2rem clamp(1rem, 2.2vw, 2.25rem) 1.75rem;
+  background: var(--esmalte-claro);
+  text-align: center;
+}
+
+.categoria:focus-visible {
+  outline-color: var(--manganes);
+  outline-offset: -6px;
+}
+
+.categoria[aria-expanded='true'] {
+  box-shadow: inset 0 0.75rem 0 var(--caramelo);
+}
+
+.categoria__nome {
+  font-weight: 600;
+  font-size: 1.375rem;
+  line-height: 1.2;
+}
+
+/* "multiply" funde o fundo branco das fotos de estúdio com a cor do cartão */
+.categoria__foto {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+}
+
+.categoria__acao {
+  margin-top: auto;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+.categoria:hover .categoria__acao {
+  text-decoration-thickness: 4px;
+}
+
+.painel {
+  grid-column: 1 / -1;
+  padding: clamp(2rem, 4vw, 3.5rem) var(--margem) clamp(2.5rem, 5vw, 4rem);
+  background: var(--manganes);
+  color: #fff;
+}
+
+.painel p {
+  margin: 0;
+}
+
+.painel__topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.25rem;
+  font-size: 1.125rem;
+}
+
+.painel__titulo {
+  margin: 0 0 0.5rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  line-height: 1.15;
+}
+
+.painel__fechar {
+  flex-shrink: 0;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 2px solid currentColor;
+  font-weight: 600;
+}
+
+.painel__fechar:hover {
+  background: #fff;
+  color: var(--manganes);
+}
+
+@media (max-width: 900px) {
+  .categorias__grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .categoria {
+    gap: 0.9rem;
+    padding: 1.25rem 0.75rem;
+  }
+
+  .categoria__nome {
+    font-size: 1.125rem;
+  }
+
+  .painel__topo {
+    font-size: 1rem;
+  }
+}
