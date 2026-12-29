@@ -20,7 +20,7 @@ export const slides = [
     botao: 'Solicitar orçamento',
     link: linkWhatsApp('Olá! Gostaria de solicitar orçamento para vasos em quantidade.'),
     fotos: [
-      { src: '/fundo.webp', alt: 'Prateleiras cheias de vasos de cerâmica esmaltados', foco: '50% 40%' },
+      { src: '/capa-oleiro.webp', alt: 'Oleiro moldando uma peça de barro ao lado de vasos e de um jarro de cerâmica', foco: '86% 10%' },
     ],
   },
   {
