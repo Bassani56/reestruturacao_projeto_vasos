@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation, useNavigationType } from 'react-router-dom'
 import Carrossel from '../components/carrossel/Carrossel.jsx'
+import Lancamentos from '../components/lancamentos/Lancamentos.jsx'
 import Sobre from '../components/sobre/Sobre.jsx'
 import Categorias from '../components/categorias/Categorias.jsx'
 import Mural from '../components/mural/Mural.jsx'
@@ -20,6 +21,9 @@ export default function Inicio() {
     <>
       {/* Parte 1: carrossel (o menu fica no App.jsx, porque aparece em todas as páginas) */}
       <Carrossel />
+
+      {/* Destaque: lançamentos (editar em src/data/lancamentos.js) */}
+      <Lancamentos />
 
       {/* Parte 2: sobre a Casa do Oleiro */}
       <Sobre />

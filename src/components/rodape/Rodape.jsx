@@ -79,6 +79,9 @@ export default function Rodape() {
               <Link to="/#sobre">Sobre nós</Link>
             </li>
             <li>
+              <Link to="/#lancamentos">Lançamentos</Link>
+            </li>
+            <li>
               <a
                 href={linkWhatsApp('Olá! Gostaria de solicitar orçamento para vasos em quantidade.')}
                 {...externo}

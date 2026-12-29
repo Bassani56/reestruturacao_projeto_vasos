@@ -1,0 +1,394 @@
+/* A única faixa caramelo da página: é o que dá destaque aos lançamentos */
+.lancamentos {
+  --fundo-vaso: #a9bcb4;
+  background: var(--caramelo);
+  padding: clamp(3rem, 6vw, 5rem) 0;
+}
+
+.lancamentos__cabecalho,
+.lancamentos__grade {
+  max-width: 92rem;
+  margin: 0 auto;
+  padding: 0 var(--margem);
+}
+
+.lancamentos__cabecalho {
+  margin-bottom: clamp(1.5rem, 3.5vw, 2.75rem);
+  font-size: 1.125rem;
+}
+
+.lancamentos__cabecalho p {
+  margin: 0.75rem 0 0;
+}
+
+/* Abertura com vídeo: ele à direita, título em cima e texto embaixo */
+.lancamentos__cabecalho--video {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    'abertura video'
+    'destaque video';
+  column-gap: clamp(1.5rem, 5vw, 5rem);
+  margin-bottom: clamp(2.5rem, 4.5vw, 4rem);
+}
+
+.lancamentos__abertura {
+  grid-area: abertura;
+}
+
+.lancamentos__destaque {
+  grid-area: destaque;
+  align-self: end;
+  padding-top: 2rem;
+}
+
+.lancamentos__destaque h3 {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(1.6rem, 2.8vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.lancamentos__destaque p {
+  max-width: 38ch;
+  margin: 0.75rem 0 1.5rem;
+}
+
+.lancamentos__video {
+  grid-area: video;
+  position: relative;
+  align-self: start;
+  /* Cresce com a largura da tela, mas nunca fica mais alto do que o espaço
+     livre abaixo do menu. No computador o quadro é um pouco mais baixo (2:3):
+     perde só uma sobra em cima. No tablet e celular, vídeo inteiro */
+  --proporcao: 2 / 3;
+  --largura-livre: 28rem;
+  width: min(var(--largura-livre), max(13rem, (100vh - var(--altura-menu) - 3rem) * var(--proporcao)));
+  width: min(var(--largura-livre), max(13rem, (100svh - var(--altura-menu) - 3rem) * var(--proporcao)));
+}
+
+.lancamentos__video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--proporcao);
+  /* preenche o quadro sempre: nunca sobra faixa vazia */
+  object-fit: cover;
+  object-position: 50% 75%;
+  border-radius: 0.75rem;
+  background: var(--manganes);
+}
+
+.lancamentos__video button {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: rgb(43 29 24 / 0.75);
+}
+
+.lancamentos__video button:hover {
+  background: var(--manganes);
+}
+
+.lancamentos__video svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: var(--esmalte-claro);
+}
+
+.lancamentos__cabecalho :focus-visible {
+  outline-color: var(--manganes);
+}
+
+.lancamentos__titulo {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  line-height: 1;
+}
+
+.lancamentos__grade {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(2rem, 3.5vw, 3rem) clamp(1rem, 2vw, 1.75rem);
+  list-style: none;
+}
+
+.lancamento {
+  grid-column: span 2;
+}
+
+.lancamento--largo {
+  grid-column: span 3;
+}
+
+.lancamento__abrir {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+}
+
+.lancamento__abrir:focus-visible {
+  outline-color: var(--manganes);
+}
+
+.lancamento__capa {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  aspect-ratio: 1;
+  background: var(--fundo-vaso);
+}
+
+.lancamento--largo .lancamento__capa {
+  aspect-ratio: 2.1;
+}
+
+.lancamento__capa img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+/* O vaso cabe inteiro no quadro, em qualquer tamanho de tela */
+.lancamento__capa--inteiro img {
+  object-fit: contain;
+}
+
+.lancamento__abrir:hover .lancamento__capa img {
+  transform: scale(1.03);
+}
+
+.lancamento__nome {
+  margin-top: 1rem;
+  font-weight: 600;
+  font-size: 1.375rem;
+  line-height: 1.25;
+}
+
+.lancamento__texto {
+  max-width: 46ch;
+  margin: 0.35rem 0 0.75rem;
+}
+
+.lancamento__acao {
+  margin-top: auto;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+.lancamento__abrir:hover .lancamento__acao {
+  text-decoration-thickness: 4px;
+}
+
+/* Janela com as fotos do lançamento */
+.lancamentos__janela {
+  width: min(94vw, 64rem);
+  max-width: none;
+  max-height: 94vh;
+  max-height: 94dvh;
+  padding: 0;
+  border: 0;
+  border-top: 0.75rem solid var(--caramelo);
+  background: var(--esmalte-claro);
+  color: var(--manganes);
+}
+
+.lancamentos__janela::backdrop {
+  background: rgb(43 29 24 / 0.88);
+}
+
+.lancamentos__conteudo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  padding: clamp(1rem, 3vw, 2.25rem);
+}
+
+.lancamentos__principal {
+  display: block;
+  width: 100%;
+  height: min(54vh, 26rem);
+  object-fit: contain;
+  background: var(--fundo-vaso);
+}
+
+.lancamentos__miniaturas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lancamentos__miniaturas button {
+  display: block;
+}
+
+.lancamentos__miniaturas button[aria-current='true'] {
+  box-shadow: 0 0 0 3px var(--manganes);
+}
+
+.lancamentos__miniaturas img {
+  display: block;
+  width: auto;
+  height: 4rem;
+  background: var(--fundo-vaso);
+}
+
+.lancamentos__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 1.125rem;
+}
+
+.lancamentos__info h3 {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.lancamentos__info p {
+  margin: 0.9rem 0 1.5rem;
+}
+
+.lancamentos__botao,
+.lancamentos__fechar {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  font-weight: 600;
+}
+
+.lancamentos__botao {
+  padding: 0 1.5rem;
+  background: var(--caramelo);
+}
+
+.lancamentos__botao:hover {
+  background: var(--caramelo-claro);
+}
+
+/* Na faixa caramelo o botão precisa ser escuro para aparecer */
+.lancamentos__botao--escuro {
+  background: var(--manganes);
+  color: var(--esmalte-claro);
+}
+
+.lancamentos__botao--escuro:hover {
+  background: var(--celadon);
+}
+
+.lancamentos__fechar {
+  margin-top: 0.5rem;
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+.lancamentos__janela :focus-visible {
+  outline-color: var(--manganes);
+}
+
+/* Tablet: os largos ocupam a linha toda e os quadrados ficam em três */
+@media (max-width: 820px) {
+  .lancamentos__cabecalho--video {
+    grid-template-rows: none;
+    grid-template-areas:
+      'abertura abertura'
+      'destaque video';
+    row-gap: 1.75rem;
+  }
+
+  .lancamentos__video {
+    --proporcao: 9 / 16;
+    --largura-livre: 42vw;
+  }
+
+  .lancamentos__destaque {
+    align-self: center;
+    padding-top: 0;
+  }
+
+  .lancamentos__grade {
+    row-gap: 2rem;
+  }
+
+  .lancamento--largo {
+    grid-column: 1 / -1;
+  }
+
+  .lancamento__nome {
+    font-size: 1.2rem;
+  }
+
+  .lancamentos__conteudo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lancamentos__principal {
+    height: min(40vh, 80vw);
+  }
+}
+
+/* Celular: dois por linha; se sobrar um sozinho, ele ocupa a linha */
+@media (max-width: 560px) {
+  .lancamento:not(.lancamento--largo) {
+    grid-column: span 3;
+  }
+
+  .lancamento:nth-child(odd of :not(.lancamento--largo)):last-child {
+    grid-column: 1 / -1;
+  }
+
+  .lancamento:nth-child(odd of :not(.lancamento--largo)):last-child .lancamento__capa {
+    aspect-ratio: 1.35;
+  }
+
+  .lancamento__nome {
+    margin-top: 0.75rem;
+    font-size: 1.125rem;
+  }
+
+  .lancamentos__miniaturas img {
+    height: 2.75rem;
+  }
+}
+
+/* Celular em pé: vídeo na largura toda, com o texto embaixo */
+@media (max-width: 480px) {
+  .lancamentos__cabecalho--video {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'abertura' 'video' 'destaque';
+    row-gap: 1.5rem;
+  }
+
+  .lancamentos__video {
+    --largura-livre: 100%;
+    justify-self: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lancamento__capa img {
+    transition: none;
+  }
+}
