@@ -3,6 +3,7 @@ import { useLocation, useNavigationType } from 'react-router-dom'
 import Carrossel from '../components/carrossel/Carrossel.jsx'
 import Sobre from '../components/sobre/Sobre.jsx'
 import Categorias from '../components/categorias/Categorias.jsx'
+import Mural from '../components/mural/Mural.jsx'
 
 export default function Inicio() {
   const { hash, search, key, state } = useLocation()
@@ -25,6 +26,9 @@ export default function Inicio() {
 
       {/* Parte 3: vasos por categoria */}
       <Categorias />
+
+      {/* Parte 4: vídeos e fotos do Instagram */}
+      <Mural />
     </>
   )
 }
