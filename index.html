@@ -12,6 +12,10 @@
       function gtag() {
         dataLayer.push(arguments)
       }
+      // Testes no computador (localhost) não entram na contagem de visitas
+      if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+        window['ga-disable-G-MK603Y24EM'] = true
+      }
       gtag('js', new Date())
       gtag('config', 'G-MK603Y24EM', { send_page_view: false })
     </script>
