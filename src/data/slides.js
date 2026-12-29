@@ -8,6 +8,7 @@ import { INSTAGRAM, linkWhatsApp } from './contato.js'
       'fotos'  = uma foto 4:3 ou duas fotos verticais 2:3, com cantos suaves, sem corte
   - fundo: cor da faixa (variáveis em index.css)
   - fotos: uma ou duas imagens da pasta public
+  - srcCelular: opcional, versão vertical da foto para celular e tablet em pé (ex.: 1080 x 1600)
   - foco: parte da foto que fica visível no recorte (object-position)
 */
 export const slides = [
@@ -20,7 +21,12 @@ export const slides = [
     botao: 'Solicitar orçamento',
     link: linkWhatsApp('Olá! Gostaria de solicitar orçamento para vasos em quantidade.'),
     fotos: [
-      { src: '/capa-oleiro.webp', alt: 'Oleiro moldando uma peça de barro ao lado de vasos e de um jarro de cerâmica', foco: '86% 10%' },
+      {
+        src: '/capa-oleiro.webp',
+        srcCelular: '/capa-oleiro-celular.webp',
+        alt: 'Oleiro moldando uma peça de barro ao lado de vasos e de um jarro de cerâmica',
+        foco: '82% 5%',
+      },
     ],
   },
   {

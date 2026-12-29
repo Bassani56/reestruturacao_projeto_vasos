@@ -46,6 +46,15 @@
   gap: clamp(0.6rem, 1vw, 1rem);
 }
 
+/* O <picture> só escolhe o arquivo; quem ocupa o espaço é a <img> */
+.slide__fotos picture {
+  display: contents;
+}
+
+.slide__fotos source {
+  display: none;
+}
+
 .slide__fotos img {
   display: block;
   width: 100%;
@@ -264,7 +273,14 @@
   }
 
   .slide--tela .slide__vaso::after {
-    background: linear-gradient(to top, rgb(43 29 24 / 0.95) 35%, rgb(43 29 24 / 0.6) 62%, transparent 90%);
+    /* Medidas em rem: a sombra acompanha a altura do texto e deixa o resto da foto livre */
+    background: linear-gradient(
+      to top,
+      rgb(43 29 24 / 0.96) 12rem,
+      rgb(43 29 24 / 0.8) 18rem,
+      rgb(43 29 24 / 0.25) 22rem,
+      transparent 26rem
+    );
   }
 
   /* Metade: a foto ocupa a parte de cima, de borda a borda */
@@ -356,6 +372,30 @@
 
   .slide--fotos .slide__conteudo {
     align-self: center;
+  }
+}
+
+/* Celular ou tablet deitado: texto à esquerda e foto livre à direita, como no computador */
+@media (max-width: 960px) and (orientation: landscape) {
+  .slide--tela {
+    align-content: center;
+  }
+
+  .slide--tela .slide__conteudo {
+    max-width: 48%;
+  }
+
+  .slide--tela .slide__vaso::after {
+    background:
+      linear-gradient(to top, rgb(43 29 24 / 0.7), transparent 25%),
+      linear-gradient(to right, rgb(43 29 24 / 0.9) 20%, rgb(43 29 24 / 0.6) 48%, transparent 75%);
+  }
+}
+
+/* Celular deitado: a tela é baixa, então o texto sobe para aparecer sem rolar */
+@media (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .slide--tela {
+    align-content: start;
   }
 }
 

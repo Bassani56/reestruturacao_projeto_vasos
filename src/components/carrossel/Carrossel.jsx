@@ -4,6 +4,8 @@ import './carrossel.css'
 
 const TEMPO_POR_SLIDE = 7000
 const DISTANCIA_MINIMA_ARRASTE = 45
+// Se mudar, mude também o preload da capa no index.html
+const TELA_EM_PE = '(max-width: 960px) and (orientation: portrait)'
 
 const prefereMenosMovimento = () =>
   typeof window !== 'undefined' &&
@@ -71,13 +73,15 @@ export default function Carrossel() {
               <div className="slide__vaso">
                 <div className="slide__fotos">
                   {slide.fotos.map((foto) => (
-                    <img
-                      key={foto.src}
-                      src={foto.src}
-                      alt={foto.alt}
-                      style={{ objectPosition: foto.foco }}
-                      draggable="false"
-                    />
+                    <picture key={foto.src}>
+                      {foto.srcCelular && <source media={TELA_EM_PE} srcSet={foto.srcCelular} />}
+                      <img
+                        src={foto.src}
+                        alt={foto.alt}
+                        style={{ objectPosition: foto.foco }}
+                        draggable="false"
+                      />
+                    </picture>
                   ))}
                 </div>
               </div>

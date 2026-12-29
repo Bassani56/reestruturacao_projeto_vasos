@@ -17,7 +17,7 @@ const modelo = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8')
 
 const BLOCO_SEO = /<!--seo-->[\s\S]*?<!--\/seo-->/
 const BLOCO_APP = '<!--app-->'
-const PRELOAD_INICIO = /\s*<link rel="preload" as="image"[^>]*>/
+const PRELOAD_INICIO = /\s*<link rel="preload" as="image"[^>]*>/g
 
 if (!BLOCO_SEO.test(modelo) || !modelo.includes(BLOCO_APP)) {
   throw new Error('O index.html perdeu as marcações <!--seo--> ou <!--app-->')
