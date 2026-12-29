@@ -19,11 +19,12 @@ export function useAnalytics() {
     })
   }, [pathname])
 
-  // Qualquer clique em link do WhatsApp conta como conversão
+  // Qualquer clique em link do WhatsApp conta como conversão.
+  // Não chamar o parâmetro de "source": o GA4 trocaria a origem real da visita por ele
   useEffect(() => {
     function aoClicar(evento) {
       const link = evento.target.closest?.('a[href^="https://wa.me/"]')
-      if (link) enviar('click_whatsapp', { source: link.dataset.origem ?? 'outro' })
+      if (link) enviar('click_whatsapp', { origem_clique: link.dataset.origem ?? 'outro' })
     }
     document.addEventListener('click', aoClicar)
     return () => document.removeEventListener('click', aoClicar)
