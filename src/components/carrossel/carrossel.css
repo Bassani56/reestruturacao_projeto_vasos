@@ -225,6 +225,12 @@
   justify-content: center;
   align-items: center;
   padding-bottom: 1rem;
+  /* A faixa ocupa a largura toda: sem isto ela cobre as setas no celular e no tablet */
+  pointer-events: none;
+}
+
+.carrossel__controles button {
+  pointer-events: auto;
 }
 
 /* A área de clique é maior que o ponto visível */
