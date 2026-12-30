@@ -5,7 +5,7 @@ import './logo.css'
 export default function Logo({ className = '' }) {
   return (
     <Link className={`logo ${className}`} to="/">
-      <img src="/logo2.webp" alt="Casa do Oleiro, página inicial" />
+      <img src="/logo-menu.webp" width="480" height="320" alt="Casa do Oleiro, página inicial" />
     </Link>
   )
 }

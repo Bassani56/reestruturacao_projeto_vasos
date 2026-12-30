@@ -24,10 +24,36 @@ export const destaque = {
     só vale sem o inteiro
   - fotos: a primeira é a capa; as outras aparecem ao abrir
 
-  O visual fecha certinho com 2 cartões largos e 3 quadrados.
+  O visual fecha certinho com os cartões largos em pares e os quadrados em trios.
   Se a lista ficar vazia, a seção some do site.
 */
 export const lancamentos = [
+  {
+    id: 'verdes-com-dourado',
+    largo: true,
+    inteiro: true,
+    nome: 'Vasos verdes com dourado',
+    texto: 'Verde brilhante com faixas douradas em relevo e borda recortada à mão. Três formatos que combinam entre si.',
+    fotos: [
+      { src: '/lancamentos/verde-dourado-trio.webp', alt: 'Três vasos de cerâmica verdes com faixas douradas em relevo' },
+      { src: '/lancamentos/verde-dourado-bojudo.webp', alt: 'Vaso bojudo verde com faixas douradas em relevo' },
+      { src: '/lancamentos/verde-dourado-cilindro.webp', alt: 'Vaso cilíndrico verde com ondas douradas em relevo' },
+      { src: '/lancamentos/verde-dourado-alto.webp', alt: 'Vaso alto verde com base dourada em relevo' },
+    ],
+  },
+  {
+    id: 'azuis-com-dourado',
+    largo: true,
+    inteiro: true,
+    nome: 'Vasos azuis com dourado',
+    texto: 'Azul intenso com a frente dourada, riscada em ondas. Três formatos que combinam entre si.',
+    fotos: [
+      { src: '/lancamentos/azul-dourado-trio.webp', alt: 'Três vasos de cerâmica azuis com a frente dourada em relevo' },
+      { src: '/lancamentos/azul-dourado-bojudo.webp', alt: 'Vaso bojudo azul com a frente dourada em relevo' },
+      { src: '/lancamentos/azul-dourado-alto.webp', alt: 'Vaso alto azul com a frente dourada em relevo' },
+      { src: '/lancamentos/azul-dourado-conico.webp', alt: 'Vaso cônico azul com galhos dourados em relevo' },
+    ],
+  },
   {
     id: 'monster-flowers',
     largo: true,

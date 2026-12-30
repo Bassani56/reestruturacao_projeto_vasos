@@ -65,7 +65,7 @@ export default function Carrossel() {
           return (
             <article
               key={slide.id}
-              className={`slide slide--${slide.formato} ${ativo ? 'slide--ativo' : ''}`}
+              className={`slide slide--${slide.formato} ${slide.fotoInteira ? 'slide--inteira' : ''} ${ativo ? 'slide--ativo' : ''}`}
               aria-roledescription="slide"
               aria-label={`${indice + 1} de ${slides.length}`}
               aria-hidden={!ativo}
@@ -79,11 +79,13 @@ export default function Carrossel() {
                         src={foto.src}
                         alt={foto.alt}
                         style={{ objectPosition: foto.foco }}
+                        fetchpriority={indice === 0 ? 'high' : 'low'}
                         draggable="false"
                       />
                     </picture>
                   ))}
                 </div>
+                {slide.legenda && <p className="slide__legenda">{slide.legenda}</p>}
               </div>
 
               <div className="slide__conteudo">

@@ -10,6 +10,9 @@ import { INSTAGRAM, linkWhatsApp } from './contato.js'
   - fotos: uma ou duas imagens da pasta public
   - srcCelular: opcional, versão vertical da foto para celular e tablet em pé (ex.: 1080 x 1600)
   - foco: parte da foto que fica visível no recorte (object-position)
+  - fotoInteira: opcional, só no formato 'metade'. A foto mantém a proporção (quase quadrada)
+    e não é cortada quando a tela muda de tamanho
+  - legenda: opcional, texto curto sobre a foto (ex.: 'Projeto de @paisagista com a nossa fonte')
 */
 export const slides = [
   {
@@ -31,16 +34,21 @@ export const slides = [
   },
   {
     id: 'projetos',
-    formato: 'fotos',
+    formato: 'metade',
     fundo: 'var(--celadon)',
     titulo: 'Vasos em quantidade para o seu projeto de paisagismo',
     texto: 'Atendemos paisagistas, arquitetos, construtoras e condomínios.',
     botao: 'Falar sobre um projeto',
     link: linkWhatsApp('Olá! Tenho um projeto e gostaria de orçamento para vasos em quantidade.'),
     fotos: [
-      { src: '/images/img_edit/img3/charuto_alto2.webp', alt: 'Dois vasos charuto altos, verde-claros, com flores', foco: '50% 75%' },
-      { src: '/images/img_edit/img4/cilindro_alto2.webp', alt: 'Vaso cilindro alto preto com folhagem', foco: '50% 55%' },
+      {
+        src: '/fonte-jardim-cliente.webp',
+        alt: 'Fonte de jardim da Casa do Oleiro, com três bacias, em um jardim com pedras e plantas',
+        foco: '100% 30%',
+      },
     ],
+    fotoInteira: true,
+    legenda: 'Nossa fonte no jardim de um cliente',
   },
   {
     id: 'revenda',

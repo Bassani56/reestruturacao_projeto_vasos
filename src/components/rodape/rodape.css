@@ -66,6 +66,7 @@
 .rodape__contatos a {
   display: block;
   width: fit-content;
+  padding-block: 0.4rem; /* área de toque maior no celular */
   color: #fff;
   font-size: 1.125rem;
   overflow-wrap: anywhere;

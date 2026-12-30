@@ -138,6 +138,20 @@
   grid-template-columns: minmax(0, calc(42vw - var(--borda) - 2.5rem));
 }
 
+/* Legenda opcional no canto de cima da foto, longe das setas e dos pontos */
+.slide__legenda {
+  position: absolute;
+  z-index: 1;
+  top: 1rem;
+  left: 1rem;
+  max-width: calc(100% - 2rem);
+  margin: 0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.5rem;
+  background: rgb(43 29 24 / 0.78);
+  font-size: 0.9rem;
+}
+
 .slide__titulo {
   margin: 0;
   font-family: var(--fonte-titulo);
@@ -359,6 +373,13 @@
   }
 }
 
+/* Tablet em pé: sobra altura na tela, então a foto cresce e aparece mais inteira */
+@media (min-width: 600px) and (max-width: 960px) and (orientation: portrait) {
+  .slide--metade {
+    grid-template-rows: min(92vw, 52vh) 1fr;
+  }
+}
+
 /* Janela larga e baixa (tablet deitado): foto e texto lado a lado */
 @media (min-width: 700px) and (max-width: 960px) and (orientation: landscape) {
   .slide--fotos {
@@ -377,6 +398,26 @@
 
 /* Celular ou tablet deitado: texto à esquerda e foto livre à direita, como no computador */
 @media (max-width: 960px) and (orientation: landscape) {
+  .slide--metade {
+    grid-template-columns: minmax(0, calc(50vw - var(--margem) - 1.5rem));
+    grid-template-rows: auto;
+    padding-top: 1.75rem;
+  }
+
+  .slide--metade .slide__vaso {
+    position: absolute;
+    left: 50%;
+    margin-inline: 0;
+  }
+
+  .slide--metade .slide__conteudo {
+    display: block;
+  }
+
+  .slide--metade .slide__texto {
+    margin-top: 0.9rem;
+  }
+
   .slide--tela {
     align-content: center;
   }
@@ -396,6 +437,96 @@
 @media (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
   .slide--tela {
     align-content: start;
+  }
+
+  .slide--metade {
+    padding-top: 1.25rem;
+  }
+
+  .slide--metade .slide__conteudo {
+    align-self: start;
+  }
+
+  .slide--metade .slide__titulo {
+    font-size: 1.6rem;
+  }
+
+  .slide--metade .slide__botao {
+    margin-top: 1rem;
+  }
+}
+
+/* Celular pequeno: legenda menor para não cobrir a peça */
+@media (max-width: 335px) {
+  .slide__legenda {
+    max-width: 11rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .slide__legenda {
+    top: 0.6rem;
+    left: 0.6rem;
+    padding: 0.25rem 0.55rem;
+    font-size: 0.8rem;
+  }
+}
+
+/*
+  Foto inteira: a moldura segue a proporção da foto (936 x 892), e não a da tela.
+  Quem se ajusta é o espaço do texto.
+*/
+.slide--inteira .slide__vaso {
+  left: auto;
+  height: 100%;
+  max-width: 58vw;
+  aspect-ratio: 936 / 892;
+}
+
+@media (max-width: 960px) {
+  /* Tela em pé: foto em cima, de borda a borda, com a altura que ela precisa */
+  .slide--inteira {
+    grid-template-rows: 95.3vw 1fr;
+  }
+
+  .slide--inteira .slide__vaso {
+    height: auto;
+    max-width: none;
+    aspect-ratio: auto;
+  }
+}
+
+/* Celular baixo: a foto cede um pouco (só da base) para o botão não descer demais */
+@media (max-width: 539px) and (max-height: 700px) and (orientation: portrait) {
+  .slide--inteira {
+    grid-template-rows: 78vw 1fr;
+  }
+}
+
+/* Janela quase quadrada, tablet ou celular deitado: foto ao lado do texto, na altura toda */
+@media (min-width: 540px) and (max-width: 960px) and (min-aspect-ratio: 2/3),
+  (max-width: 960px) and (orientation: landscape) {
+  .slide--inteira {
+    grid-template-columns: minmax(0, calc(50vw - var(--margem) - 1.25rem));
+    grid-template-rows: auto;
+    padding-top: 1.75rem;
+  }
+
+  .slide--inteira .slide__vaso {
+    position: absolute;
+    left: auto;
+    height: 100%;
+    max-width: 50vw;
+    margin-inline: 0;
+    aspect-ratio: 936 / 892;
+  }
+
+  .slide--inteira .slide__conteudo {
+    display: block;
+  }
+
+  .slide--inteira .slide__texto {
+    margin-top: 0.9rem;
   }
 }
 

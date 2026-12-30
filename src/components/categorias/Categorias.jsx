@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useRef } from 'react'
 import { useLocation, useSearchParams } from 'react-router-dom'
 import { categorias } from '../../data/catalogo.js'
+import Foto from '../foto/Foto.jsx'
 import ProdutosDaCategoria from './ProdutosDaCategoria.jsx'
 import './categorias.css'
 
@@ -62,9 +63,10 @@ export default function Categorias() {
                 onClick={() => abrir(aberta ? null : categoria.id)}
               >
                 <span className="categoria__nome">{categoria.nome}</span>
-                <img
+                <Foto
                   className="categoria__foto"
                   src={categoria.principal.fotos[0]}
+                  tamanho="(max-width: 900px) 45vw, 22vw"
                   alt=""
                   loading="lazy"
                   decoding="async"
