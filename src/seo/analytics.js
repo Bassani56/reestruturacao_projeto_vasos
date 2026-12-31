@@ -13,7 +13,7 @@ export function useAnalytics() {
   // O index.html desliga o page_view automático; todos são enviados por aqui
   useEffect(() => {
     enviar('page_view', {
-      page_path: pathname + window.location.search,
+      page_path: pathname,
       page_title: document.title,
       page_location: window.location.href,
     })
